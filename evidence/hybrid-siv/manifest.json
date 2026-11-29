@@ -1,0 +1,41 @@
+{
+  "links": [
+    {
+      "name": "siv-rate",
+      "rate": 0.215,
+      "fidelity": 0.66,
+      "window": 0.05,
+      "attempts_per_herald": null
+    },
+    {
+      "name": "ion-siv-rate",
+      "rate": 1032.0,
+      "fidelity": 0.879,
+      "window": 0.001,
+      "attempts_per_herald": 731
+    }
+  ],
+  "requested_horizon_s": {
+    "siv-rate": 400.0,
+    "ion-siv-rate": 5.0
+  },
+  "warmup_fraction": 0.2,
+  "first_seed": 14271,
+  "replicates": 4,
+  "cells": 58,
+  "trajectories": 696,
+  "author_revision": "0a0251dd5f38eb1669ff6abe18ab83436ddbba18",
+  "runtime_fingerprint_sha256": "2c9dd6a5db0a341377c2e677297aa607cb6a7127fe314fd668eaae090e2bc595",
+  "source_hashes": {
+    "scripts/siv_compare.py": "2d183dd88cd7c171f18038b40d709d188b93e2cadffc31685865ba5b17f587d5",
+    "scripts/siv_physics.py": "d6961e2d1bfbd8d0dde130ef4896d733eb52e7d23d75191731d8274cce85b196",
+    "scripts/siv_experiment.py": "bc3bac6c9b84337da30cc233afd85d1a568f40cedd3e936bbbe7e3e832b396d9",
+    "scripts/qcast_poqi.py": "19086ec644b33708b6676d4346fb14c5313b56ae87d827bfcceb1fbd1929e193",
+    "scripts/qcast_pilot.py": "fb2de69d4757ac1668ed54ec8816def712f053eb6b1294465002427a909aa818",
+    "scripts/qcast/SlotBridge.kt": "1371a8d248a5b1bc93f4aea2b1f88a61807a5904f3b9c16072f65b081ef24ae0",
+    "src/poqi/simulation/inventory.py": "971f71d3b0397f310de7f5624c23f009ec45db1ea43af3f1c57ddd71f4117d22",
+    "src/poqi/simulation/sequence_adapter.py": "8ea5b06fb8cc39fef6aeab4e8fab43efeeb965a2ce6fe1c403d9181f17db3448"
+  },
+  "observations_sha256": "9b72d3f9e5bfad663c9934bacac62cab32c40bd988ae6a32c3a539ce1dc84bf5",
+  "summary_sha256": "58619c46b5fda13e2b2bea7c93f6057e3979eaacb81b3d4a08482b6d49306fc2"
+}
