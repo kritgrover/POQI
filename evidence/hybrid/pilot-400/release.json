@@ -1,0 +1,16 @@
+{
+  "measurement": {
+    "trajectories": 40,
+    "slots": 16000,
+    "seeds": 4,
+    "cells": 4,
+    "summary_rows": 492,
+    "paired_rows": 328
+  },
+  "sha256": {
+    "protocol.json": "5287d82282433c8f6bc2fb9a1c29c6227f6d0b0d2524ad9b1e6670315856149b",
+    "runs.jsonl.gz": "571396a05b9a0a6d8be65d40282a68450e88f08f2d1e203d7f6db7f1c6635c32",
+    "cells.csv.gz": "ad15601a8fc2c7445d44ff8c103f0793dbc7e04e7a1b3cac2d8d8d8f6af93596",
+    "paired.csv.gz": "d42809398a401eae0ef1f16589d93de3307a7b188c808d36fa9da9cd9fb68ba0"
+  }
+}

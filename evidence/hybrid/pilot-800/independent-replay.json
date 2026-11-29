@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "trajectories": 40,
+  "slots": 32000,
+  "completions": 18509,
+  "final_pairs": 48,
+  "verifier_sha256": "7678121632fcd5e2ae0c69c7d33273d92154bd55fed59903f87a16e66e50c9fd",
+  "observations_sha256": "12a018acdea8d6d0d9da4793d95a1952c75d358d7aaa50c41d506c9b2f011e47"
+}

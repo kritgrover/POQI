@@ -82,6 +82,14 @@ Q-CAST demands restored service to the previously unserved diagonal in all ten
 seeds. Persistent POQI without expiry reached a permanently frozen inventory
 in all ten seeds under the same workload. [Diamond diagnostics](QCAST_Concurrent_Results.md#why-the-two-qubit-diamond-failed)
 
+The cache-first hybrid consumes a stored pair for the requested endpoints, then
+uses Q-CAST to plan outstanding requests on the available qubits. POQI can
+replenish its cache on unused channels. The [three-way comparison](QCAST_Hybrid_Results.md)
+reports service, waiting and starvation over a common memory and lifetime grid.
+The [SiV memory experiment](SiV_Comparison_Results.md) measures the same three
+policies with shared optical ports, timed electron–nuclear transfers and a
+minimum delivery fidelity. [Original experimental plan](QCAST_Hybrid_Comparison_Plan.md)
+
 The [saturated-chain theorem](Saturated_Chain_Theorem.md) gives an exact memory
 tradeoff for a three-node chain with a continuously waiting endpoint request,
 fixed neighbor reservations and no expiry. Pressure relaxation achieves the

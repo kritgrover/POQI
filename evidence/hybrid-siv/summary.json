@@ -1,0 +1,2032 @@
+[
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.0,
+      "qcast": 0.0,
+      "hybrid": 0.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.003125,
+      "qcast": 0.003125,
+      "hybrid": 0.003125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.00546875,
+      "qcast": 0.00546875,
+      "hybrid": 0.00546875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.0,
+      "qcast": 0.0,
+      "hybrid": 0.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.003125,
+      "qcast": 0.003125,
+      "hybrid": 0.003125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.00546875,
+      "qcast": 0.00546875,
+      "hybrid": 0.00546875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.0,
+      "qcast": 0.0,
+      "hybrid": 0.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.003125,
+      "qcast": 0.003125,
+      "hybrid": 0.003125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.00546875,
+      "qcast": 0.00546875,
+      "hybrid": 0.00546875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.0,
+      "qcast": 0.0,
+      "hybrid": 0.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.003125,
+      "qcast": 0.003125,
+      "hybrid": 0.003125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.00546875,
+      "qcast": 0.00546875,
+      "hybrid": 0.00546875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.0,
+      "qcast": 0.0,
+      "hybrid": 0.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.003125,
+      "qcast": 0.003125,
+      "hybrid": 0.003125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.00546875,
+      "qcast": 0.00546875,
+      "hybrid": 0.00546875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 2,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.00390625,
+      "qcast": 0.00390625,
+      "hybrid": 0.00390625
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 2,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005469047667446458,
+      "qcast": 0.005469047667446458,
+      "hybrid": 0.005469047667446458
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 5.846e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005468190718579732,
+      "qcast": 0.005468190718579732,
+      "hybrid": 0.005468190718579732
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.99
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 0.005467603590468925,
+      "qcast": 0.005467603590468925,
+      "hybrid": 0.005467603590468925
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 42.875,
+      "qcast": 42.875,
+      "hybrid": 42.875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 44.0,
+      "qcast": 44.0,
+      "hybrid": 44.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 44.0,
+      "qcast": 44.0,
+      "hybrid": 44.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 43.99534089339939,
+      "qcast": 43.99534089339939,
+      "hybrid": 43.99534089339939
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 1,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 43.99534089339939,
+      "qcast": 43.99534089339939,
+      "hybrid": 43.99534089339939
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 42.875,
+      "qcast": 42.875,
+      "hybrid": 42.875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 93.8125,
+      "qcast": 153.9375,
+      "hybrid": 153.9375
+    },
+    "hybrid_minus": {
+      "poqi": [
+        60.125,
+        51.86633722473789,
+        68.38366277526211
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 72.875,
+      "qcast": 153.9375,
+      "hybrid": 153.875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        81.0,
+        63.8773987973763,
+        98.1226012026237
+      ],
+      "qcast": [
+        -0.0625,
+        -1.3768654142877514,
+        1.2518654142877514
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 78.4291943483185,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.0461865088487
+    },
+    "hybrid_minus": {
+      "poqi": [
+        75.6169921605302,
+        66.45115010858471,
+        84.78283421247569
+      ],
+      "qcast": [
+        -0.0624933819508513,
+        -0.26137521444502154,
+        0.13638845054331897
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 2,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 71.3674421878723,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.0461865088487
+    },
+    "hybrid_minus": {
+      "poqi": [
+        82.67874432097639,
+        74.5245891887154,
+        90.83289945323739
+      ],
+      "qcast": [
+        -0.0624933819508513,
+        -0.26137521444502154,
+        0.13638845054331897
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 42.875,
+      "qcast": 42.875,
+      "hybrid": 42.875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 52.6875,
+      "qcast": 153.9375,
+      "hybrid": 154.0
+    },
+    "hybrid_minus": {
+      "poqi": [
+        101.3125,
+        87.87563171165024,
+        114.74936828834976
+      ],
+      "qcast": [
+        0.0625,
+        -0.13640289408023173,
+        0.26140289408023176
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 110.0,
+      "qcast": 153.9375,
+      "hybrid": 153.9375
+    },
+    "hybrid_minus": {
+      "poqi": [
+        43.9375,
+        28.05720786758017,
+        59.817792132419825
+      ],
+      "qcast": [
+        0.0,
+        -0.3248070659062777,
+        0.3248070659062777
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 50.807119526042186,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        103.30156036475736,
+        90.67138955697597,
+        115.93173117253876
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 50.93210628994389,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        103.17657360085565,
+        90.38046848307343,
+        115.97267871863787
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 42.875,
+      "qcast": 42.875,
+      "hybrid": 42.875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 44.0,
+      "qcast": 153.9375,
+      "hybrid": 153.9375
+    },
+    "hybrid_minus": {
+      "poqi": [
+        109.9375,
+        98.05482069838234,
+        121.82017930161766
+      ],
+      "qcast": [
+        0.0,
+        -0.3248070659062777,
+        0.3248070659062777
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 154.0625,
+      "qcast": 153.9375,
+      "hybrid": 154.125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0625,
+        -0.13640289408023173,
+        0.26140289408023176
+      ],
+      "qcast": [
+        0.1875,
+        -0.694576964732674,
+        1.069576964732674
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 67.1178922152144,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        86.99078767558515,
+        72.70448116170287,
+        101.27709418946743
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 8,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 75.67948554248105,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        78.4291943483185,
+        61.75985924891874,
+        95.09852944771828
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.001,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 42.875,
+      "qcast": 42.875,
+      "hybrid": 42.875
+    },
+    "hybrid_minus": {
+      "poqi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 44.0,
+      "qcast": 153.9375,
+      "hybrid": 153.9375
+    },
+    "hybrid_minus": {
+      "poqi": [
+        109.9375,
+        98.05482069838234,
+        121.82017930161766
+      ],
+      "qcast": [
+        0.0,
+        -0.3248070659062777,
+        0.3248070659062777
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.1,
+      "nuclear_t2": null,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 154.125,
+      "qcast": 153.9375,
+      "hybrid": 154.0625
+    },
+    "hybrid_minus": {
+      "poqi": [
+        -0.0625,
+        -0.26140289408023176,
+        0.13640289408023173
+      ],
+      "qcast": [
+        0.125,
+        -0.5640198366389044,
+        0.8140198366389044
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.013,
+      "nuclear_t2": 1.0,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 65.30558413863972,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        88.80309575215983,
+        74.35025569259231,
+        103.25593581172735
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 10,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 75.9919524522353,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        78.11672743856425,
+        62.03310064740159,
+        94.20035422972691
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": null,
+      "ports": 2,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 69.8125,
+      "qcast": 154.125,
+      "hybrid": 154.125
+    },
+    "hybrid_minus": {
+      "poqi": [
+        84.3125,
+        71.7018891953768,
+        96.9231108046232
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 2,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 58.12407728027317,
+      "qcast": 154.1225533044663,
+      "hybrid": 154.1225533044663
+    },
+    "hybrid_minus": {
+      "poqi": [
+        95.99847602419311,
+        82.61837183708118,
+        109.37858021130504
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 5.846e-05,
+      "transfer_visibility": 0.9360630000000001
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 49.06172114517682,
+      "qcast": 154.06005429663804,
+      "hybrid": 154.06005429663804
+    },
+    "hybrid_minus": {
+      "poqi": [
+        104.99833315146121,
+        90.77734971942026,
+        119.21931658350216
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "link": "ion-siv-rate",
+    "register": {
+      "centers": 4,
+      "electron_t2": 0.013,
+      "nuclear_t2": 2.1,
+      "ports": 1,
+      "threshold": 0.55,
+      "transfer_seconds": 2.923e-05,
+      "transfer_visibility": 0.99
+    },
+    "seeds": [
+      14271,
+      14272,
+      14273,
+      14274
+    ],
+    "useful_per_s": {
+      "poqi": 112.1131272198274,
+      "qcast": 154.10867989079955,
+      "hybrid": 154.10867989079955
+    },
+    "hybrid_minus": {
+      "poqi": [
+        41.995552670972145,
+        31.95907864896507,
+        52.03202669297922
+      ],
+      "qcast": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+]
