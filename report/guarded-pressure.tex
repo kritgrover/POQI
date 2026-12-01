@@ -1,0 +1,264 @@
+% From the repository root: tectonic --outdir report report/guarded-pressure.tex
+% Self-contained LaTeX source. The bibliography and vector figure are embedded.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=.87in,right=.87in,top=.82in,bottom=.83in,headheight=15pt,headsep=16pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,graphicx}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={Guarded pressure on a finite-memory quantum repeater},pdfsubject={Saturated throughput, offered-load stability and finite-memory evidence},pdfauthor={POQI project}}
+\definecolor{ink}{HTML}{17364A}
+\definecolor{accent}{HTML}{006C68}
+\definecolor{soft}{HTML}{EAF4F2}
+\definecolor{muted}{HTML}{415867}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{accent}#1}}
+\newcommand{\lead}[1]{\par\noindent\textbf{#1}\enspace}
+\newcommand{\src}[1]{\par{\footnotesize\raggedright\color{muted}#1\par}}
+\newcommand{\rec}[1]{{\small\nolinkurl{#1}}}
+\newcommand{\panel}[1]{\par\smallskip\noindent\colorbox{soft}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}#1\vspace{3pt}}}\par\smallskip}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\done}{\hfill\(\square\)}
+\newcommand{\chainbase}{\color{lightgray}\put(12,8){\line(1,0){96}}}
+\newcommand{\chainnodes}{\color{ink}\multiput(12,8)(48,0){3}{\circle*{4}}%
+\put(12,-3){\makebox(0,0){L}}\put(60,-3){\makebox(0,0){C}}\put(108,-3){\makebox(0,0){R}}}
+\newcommand{\thm}[2]{\par\medskip\noindent{\large\sffamily\bfseries\color{ink}Theorem #1.\ #2}\par\nobreak\smallskip}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{2.2ex plus .2ex}{.7ex}{\normalfont\Large\sffamily\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{1.6ex plus .2ex}{.4ex}{\normalfont\large\sffamily\bfseries\color{ink}}}
+\def\ps@report{\def\@oddhead{\small\sffamily\color{muted}POQI\hfill Finite-memory entanglement swapping}\let\@evenhead\@oddhead
+\def\@oddfoot{\small\sffamily\color{muted}Technical report \enspace/\enspace December 2026\hfill\thepage}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{report}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus .4pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\renewcommand{\arraystretch}{1.16}
+\setlength{\emergencystretch}{1.3em}
+\raggedbottom
+\begin{document}
+\kicker{SUPERVISOR TECHNICAL REPORT \hfill 1 DECEMBER 2026}
+\par\vspace{4pt}
+{\fontsize{25}{29}\selectfont\sffamily\bfseries\color{ink}Guarded pressure on a finite-memory\\quantum repeater\par}
+\smallskip
+An entanglement swap can free two scarce memory slots and still destroy the only pair a future request needs. On a three-node chain, the physical link on which each qubit was generated identifies the endpoint swap that can cause permanent loss of service.
+
+\panel{\textbf{Answer to the policy question.} Under the chain assumptions below, with a request always waiting, guarded pressure at \(M\ge2\) slots per node delivers at the same long-run rate as corrected balancing at \(M+2\). At a common budget, guarded and unguarded pressure follow identical saturated trajectories. With an initially empty offered-request queue, the stability result covers \(M=2\), where guarded pressure is positive recurrent precisely for \(0<\delta< (1/u+1/v-1/(u+v))^{-1}\). At equality, the queue returns to zero almost surely with infinite mean return time to empty inventory and queue.}
+
+\section{Model}\label{sec:model}
+The network is left--center--right. Inventory starts empty. A Bell pair occupies one physical slot at each of its two current partners. Every node has \(M\) hard integer slots. The center reserves \(a=\lceil M/2\rceil\) toward the left and \(b=\lfloor M/2\rfloor\) toward the right. Each leaf reserves all \(M\) toward the center. Independent Poisson clocks of rates \(u,v>0\) offer one successful elementary generation at a time. Acceptance needs free slots and origin reservations at both ends. Settling still follows a rejected attempt. A swap measures the two pivot qubits, freeing their slots and creating a pair between their remote partners. Both surviving qubits keep their physical origins.
+
+Theorems use continuous time, instantaneous successful swaps, one pair per input and per request (\(D=1\)), unlimited lifetime, and no eviction or routing fallback. Only the two leaves request entanglement. Under saturation an endpoint request is always waiting. Under offered demand an independent rate-\(\delta>0\) Poisson process adds unit requests to an initially empty, unbounded first-in, first-out queue (FIFO).
+
+\section{Protocol and event order}\label{sec:protocol}
+For distinct partners \(x,y\) of pivot \(i\), let \(l=C_{ix},\,r=C_{iy},\,o=C_{xy}\) be pair counts. \textit{Corrected balancing} permits a swap if \(o+1\le\min(l-1,r-1)\) \cite{poqi}. \textit{Pressure} also permits \(o\le\min(l-1,r-1)\) when the pivot is full or an input frees a full, positive local origin quota. \textit{Guarded pressure} requires different origins at the pivot for both branches \cite{talsma}. It first checks eligibility using the ordinary oldest inputs, then chooses the first compatible combination, rechecking pressure on those inputs when using relaxation.
+
+After each generation attempt or request, update admission or append the request. Visit pivots in graph order (left, center, right on the checked chain), make at most one eligible swap per visit, prefer smallest output count and break ties by partner order. Inputs are ordered by deadline, admission time, then ID. Repeat passes until no swap occurs, then drain service \emph{once}. Even a rejected attempt triggers this sequence. The event simulator rounds to ticks and orders ties by expiry, generation, explicit swap, request, then finish. The theorems have almost surely distinct external event times.
+
+\clearpage
+\section{Theory}\label{sec:theory}
+Each statement uses the empty-start chain, hard origin quotas, perfect swaps, event order and unlimited storage lifetime of Sections~\ref{sec:model}--\ref{sec:protocol}. \(C(t)\) counts completions and \(Q(t)\) pending requests after service. All rate limits are almost sure.
+
+\thm{1}{Two slots per node under saturation}
+With permanent backlog, pressure serves for \(M\ge2\) and corrected balancing for \(M\ge4\). Below these thresholds their rates are zero. In the positive-service cases, \(\pi\) is the stationary law of the settled left-minus-right elementary pair count. Take \([L,U]=[-b,a]\) for pressure and \([1-b,a-1]\) for balancing. For \(\rho=u/v,\ n=U-L+1\),
+\begin{equation}\label{eq:rate}
+\pi_{L+j}=\frac{\rho^j}{\sum_{k=0}^{n-1}\rho^k},\quad 0\le j<n,\qquad
+\lim_{t\to\infty}\frac{C(t)}t=u(1-\pi_U)=v(1-\pi_L).
+\end{equation}
+Guarded and unguarded pressure at the \emph{same} \(M\) agree event by event on a common generation sequence. Their saturated rate at \(M\ge2\) equals balancing's at \(M+2\). For \(u=v=\lambda\) this common rate is \(\lambda M/(M+1)\). To see the difference between budgets, start empty. Left then right yields a completion for pressure at two slots and none for balancing at four. Proof in Appendix~\ref{app:sat}.
+
+\thm{2}{Unguarded pressure can lose service permanently}
+With \(M=2\) and offered Poisson demand, put \(m=1/u+1/v-1/(u+v)\) and \(\mu_2=1/m\). The probability of eventually holding two center qubits paired to the same leaf is one for \(0<\delta\le\mu_2\) and strictly between zero and one for \(\delta>\mu_2\). This inventory is absorbing even as requests accumulate. Appendix~\ref{app:lock} derives the exact probability. For \(u=v=1\), \(\mu_2=2/3\) and the lock probability at \(\delta=1\) is about \(0.4853\). The other outcome above threshold is an endless busy period.
+
+\thm{3}{Guarded pressure with an offered queue}
+With \(M=2\) and the same offered demand, the reachable joint inventory-count and queue process has the following classification. At and below threshold it returns to empty inventory and queue almost surely. Above threshold it eventually remains busy. Proof in Appendix~\ref{app:queue}.
+
+\begin{center}\small\begin{tabular}{@{}lccc@{}}\toprule
+Offered rate & Recurrence & \(\lim C(t)/t\) & \(\lim Q(t)/t\)\\\midrule
+\(0<\delta<\mu_2\)& Positive recurrent & \(\delta\) & \(0\)\\
+\(\delta=\mu_2\)& Null recurrent & \(\mu_2\) & \(0\)\\
+\(\delta>\mu_2\)& Transient & \(\mu_2\) & \(\delta-\mu_2\)\\\bottomrule
+\end{tabular}\end{center}
+
+\lead{Where the guard fails.} In a diamond with edges \(01,02,13,23\), demands \(03,01,12\), two slots and one reservation per neighbor, two occupied pivot qubits already have different origins. The orientation test therefore leaves the pressure policy unchanged. From empty, five successive generation events \(01,02,23,02,13\) with no requests leave two \(13\) pairs and one \(02\). Nodes 1 and 3 are full and both origin quotas on \(02\) are occupied. Each node has a single partner and every demanded pair is absent. With no expiry or recovery, all generation, swaps and service remain disabled. In the separate slotted lossy diamond with no expiry, both policies froze in 10/10 archived and 8/10 fresh seeds (400 slots each). Sparse five- and six-cycles also have freeze witnesses. The offered-load classification is specific to this chain and budget.\par
+\src{Witnesses in \rec{evidence/theory/uncapped-freezes.json}. Slotted runs in \rec{evidence/prior/qcast/guarded-diamond-02/}.}
+
+\clearpage
+\section{Evaluation}\label{sec:eval}
+\subsection{What the executable checks establish}
+Single-event replays check the simulator's inventory, origins and service against the proofs. Saturation was emulated by preloading enough requests to keep one waiting across the event. The saved checks reproduced on this checkout comprise 1,030 reachable one-generation transitions at \(M=1,\dots,16\) and 96 stationary reward checks at \((u,v)=(1,1),(1,2),(2,1)\). Unguarded offered demand has 87 transitions from 29 representatives including both traps. Guarded pressure has 51 from 17 representatives (eight idle inventories and three busy inventories at \(q=1,2,3\)), plus 486 saturated transitions matched against unguarded pressure. Beyond these representatives, the busy update depends only on inventory and whether a completion empties the queue. A finite first-passage check at critical unit-link load bounds lock probability only by \([0.98966,1]\). The critical extinction argument gives probability one.
+\par\src{Source records in \rec{evidence/prior/saturated-chain-theorem-02/} (checks, transitions, probabilities) and \rec{evidence/prior/guarded-chain-01/check.json}.}
+
+\subsection{How many slots meet a blocking target?}
+Here blocking is rejected \emph{physical generation attempts} divided by offered attempts within each run. The three-node chain uses corrected balancing, reserved admission, \(u=v=\delta=1\), and inherited lifetime 10. The direct control has one rate-one link, lifetime 10, no swaps and no requests. Five unlimited-memory seeds (1271--1275) calibrated all three rules. Validation used ten independent seeds (3271--3280) matched across budgets. Observations use \([1000,4000)\) abstract time units. Brackets give pointwise 95\% Student intervals across validation seeds, conditional on the fitted rules.
+
+\begin{center}\small\begin{tabular}{@{}llrrl@{}}\toprule
+System & Sizing rule & Slots/node & Predicted loss & Measured loss [95\% interval]\\\midrule
+Chain & Mean occupancy & 8 & --- & 14.247\% [13.669, 14.824]\\
+& Erlang B & 19 & 0.717\% & 3.653\% [3.203, 4.103]\\
+& Unlimited-state tail & 32 & 0.799\% & 0.239\% [0.164, 0.314]\\\addlinespace
+Direct & Mean occupancy & 10 & --- & 21.694\% [21.021, 22.367]\\
+& Erlang B & 18 & 0.714\% & 0.598\% [0.426, 0.771]\\
+& Unlimited-state tail & 19 & 0.558\% & 0.315\% [0.199, 0.431]\\\bottomrule
+\end{tabular}\end{center}
+Mean sizing covers the calibrated offered load at each quota. Erlang fits marginal loss probabilities and combines the chain's two endpoint checks as independent. The tail rule counts joint pre-arrival states in unlimited trajectories that would fail each candidate admission test. Of the tested chain budgets, 31 was the smallest with measured mean and upper pointwise limit below 1\%. All rejections at 8, 19 and 32 were labelled reservation failures. The direct link is an Erlang loss system with shared occupancy at both ends. On the chain, physical offers are Poisson, but admission needs two quotas, releases depend on the state, and a surviving half's holding clock continues across swaps. Endpoint dependence alone cannot close the gap at 19 with the fitted marginals.
+
+Without expiry, doubling the calibration horizon from 2,000 to 4,000 changed mean/Erlang/tail choices from \(88/106/240\) to \(118/140/363\). A predictive sizing rule still needs validation away from its fitted operating point. The average-memory linear program (LP) constrains rates times prescribed residence coefficients. A mean slot budget does not certify that a pivot can ever hold the two simultaneous inputs needed for a swap.
+\par\src{Source records in \rec{Memory_Sizing_Results.md} and \rec{results/memory/blocking-point4/report/} (sizing and seed observations).}
+
+\clearpage
+\subsection{Implementation correction and service by distance}
+The released and corrected implementations were compared on a 25-node cycle and wrapped-grid overlay, each with 35 consumer pairs, unlimited memory, 20 preloaded pairs per edge, mean generation batch 10, and five matched repetitions. At \(D=1\) over 1,000 iterations from initialization, mean completions rose from 604.0 to 723.8 on the cycle (19.8\%) and from 754.6 to 858.2 on the overlay (13.7\%). The paired gains in \emph{counts} were 119.8 [45.13, 194.47] and 103.6 [18.90, 188.30]. These relative gains are ratios of replicate means. Correcting stale swap candidates and recomputing the current minimum-output choice produced the 14--20\% gain. The overhead denominator correction coincides with the released denominator at \(D=1\). Neither pressure nor a guard was in this comparison.
+
+In the resource model, a swap consumes \(D\) pairs per input and yields one output. At \(D=2\), all five repetitions per implementation and topology delivered by 10,000 iterations. At \(D=3\) on the cycle, both implementations had counts \(3,1,0,1,13\). The corrected first-completion times were \(4366,33,>10000,4489,4473\). In total, 4/5 delivered (95\% Wilson interval 37.6--96.4\%). The restricted mean, including the censored run at the horizon, was 4,672.2 iterations [279.0, 9,065.4]. The path-normalized swap overhead is undefined in the zero-completion run. The two horizons are nested observations of the same trajectories.
+\par\src{Source records in \rec{Issues_and_Fixes.md}, \rec{results/statistics/pilot/comparison.csv}, \rec{results/scaling/report/observations.csv}. Count and time intervals are pointwise Student intervals across runs, paired for differences.}
+
+\begin{figure}[h!]\centering\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+& \multicolumn{2}{c}{3 slots/node} & \multicolumn{2}{c}{4 slots/node} & Seeds with\\
+Distance & Pressure & Guarded & Pressure & Guarded & exposure\\\midrule
+5 hops & \(\mathbf{0/7}\) & \(\mathbf{0/7}\) & \(7/7\) & \(7/7\) & 5 of 6\\
+6 hops & \(\mathbf{0/3}\) & \(\mathbf{0/3}\) & \(3/3\) & \(3/3\) & 3 of 6\\
+All sampled & \(16/84\) & \(21/84\) & \(\mathbf{84/84}\) & \(\mathbf{84/84}\) & 6 of 6\\\bottomrule
+\end{tabular}
+\caption{Demand classes receiving at least one completion on an open \(4\times4\) grid. Each denominator counts pair--seed observations at that distance in \([500,2000)\), with 14 sampled nonneighbor pairs per seed, unit link rates, reserved memory, no recovery or expiry. The same six seeds drive every column. Pairs are distinct within each seed and can recur across seeds. Counts from \rec{evidence/recovery/reserved/runs.json.gz}.}\label{fig:grid}
+\end{figure}
+
+\subsection{Recovery changes the cost of service on a cycle}
+On the separate synchronous eight-node cycle, each edge has one fallible generation opportunity per slot (\(p=0.5\)), each node has two origin-reserved slots, swaps succeed and lifetime is ten slots. Service follows swapping, per pair. Three sampled nonneighbor classes carry 10\% of potential generation in hop-weighted demand. Across 12 matched seeds and 1,500 slots after 500 warm-up slots, oriented pressure with pre-attempt eviction served 92.6\% of nominal core demand, single random swap (SRS, swap-attempt probability 0.5) served 79.9\%, and oriented pressure alone served 70.0\%. Eviction gained 12.6 percentage points [7.0, 18.2] over SRS, at 52.48 versus 27.28 attempts per completion. Eviction can discard stock even when the replacement fails. The realized window-arrival cohort still had 15.6\%, 33.3\%, and 44.7\% unfinished, respectively. Cost and service are seed-level ratios. Window completions include old requests. With 12 nodes and four slots, the paired eviction--SRS difference was \(-6.1\) points [\(-10.2,-2.0\)].\par
+\src{Source records in \rec{evidence/matched/runs.jsonl.gz} and \rec{evidence/matched/paired.csv}. Paired intervals are pointwise 95\% across seeds.}
+
+\clearpage
+\subsection{Visit order and route planning}
+On the lossless eight-cycle, a frozen test compared fixed and freshly shuffled pivot order per slot. Five percent normalized load preserves the lossy study's absolute demand law. With one slot per origin, perfect synchronous generation and swaps, immediate pre-attempt eviction, post-swap service, and a path-length limit of at least six on this eight-cycle, each slot begins swapping on a full elementary cycle. A visited pivot contracts the cycle until only three nodes remain. There, the candidate output already exists and the pressure test fails. The last three pivots therefore determine all serviceable pairs. In ascending order only one nonneighbor pair, \((5,7)\), survives. All twelve held-out demand sets omit it.
+
+For 12 fresh seeds (13101--13112) in the 1,500-slot window after 500 slots, fixed eviction, shuffled eviction and SRS completed respectively 0, 99.63 and 84.03\% of \emph{nominal} core arrivals (equal weight per seed). Shuffling gained 99.63 points [95.37, 103.88]. Pooled shuffled completions divided by realized window arrivals give \(2612/2618=99.77\%\). Old backlog can contribute to the numerator. For the window-arrival cohort, fixed order left all 2,618 unfinished. The saved per-seed totals bound shuffled unfinished arrivals between 12 and 28. For a seed with arrivals \(A\), completions \(C\) and final backlog \(B\), the count lies in \([\max(0,A-C),\min(A,B)]\).
+\par\src{Source records in \rec{evidence/matched-lossless/holdout/} (frozen protocol, seeds and paired differences). SRS uses simultaneous swap selection \cite{srs}. Pressure visits pivots sequentially.}
+
+\lead{What Q-CAST and the hybrid are given.} The opportunity-clock comparison wraps Shi and Qian's native primary and recovery path planner \cite{qcast} at the authors' post-publication revision \texttt{0a0251d}. At each integer boundary, finish the preceding slot, serve previously visible demand, then expose new requests. New arrivals become visible at the next boundary. All arms start empty. Each delivered Bell pair retires one oldest matching request. A global-FIFO control also tested blocking across classes.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.75\linewidth}@{}}\toprule
+Resource & Common interface and policy differences\\\midrule
+Physical trials & Two lanes per edge per slot. Commit endpoint qubits and lanes before seeing outcomes. Failures cost a full slot and swaps succeed. No separate optical port or fidelity filter in this abstract clock.\\
+Native Q-CAST & Uses pending demand to allocate from free node totals. Replays recovery on selected outcomes and resets unused pairs at slot end.\\
+Persistent pressure & Keeps generated stock against the next slot's hard budget, with fixed quotas per physical origin. Can serve from cache at the start. Finite-cutoff outputs inherit the earliest input deadline.\\
+Released hybrid & Exact cache hits first. On misses Q-CAST plans on residual \emph{physical} qubits and lanes. Unguarded pressure stocks unused resources under origin quotas. A quota can disable a lane that a planner could use.\\\bottomrule
+\end{tabular}\end{center}
+On a diamond with rates \(0.50,0.25,0.15\) for \(03,01,12\), respectively, concurrent per-pair service across ten matched seeds in \((100,400]\) gave reset Q-CAST 0.9050 and persistent unguarded pressure 0.5913 completions/slot at four slots and \(p=0.5\), a paired difference of 0.3137 [0.2799, 0.3474]. With perfect links it was 0.0037 [\(-0.0107,0.0180\)]. At two slots and \(p=0.5\), native order gave pair \(12\) zero service in all ten seeds. Reversing tie priority restored service in all ten. Across seven systems and the four physical conditions, 193/280 global-FIFO runs had zero measured service versus 10/280 with per-pair service.
+\par\src{Source records in \rec{evidence/prior/qcast/concurrent-main-01/} and \rec{order-sensitivity-01/} under the same parent. Units and intervals use completions per slot and paired seeds.}
+
+\clearpage
+\subsection{A cache can help or hinder the planner on the same diamond}
+The archived hybrid grid crosses the chain and diamond, six budgets (2--10 slots), six lifetimes (1--100 slots or unlimited) and two generation probabilities (0.5 and 1). Each of the 144 cells has 20 paired seeds. Reset Q-CAST is reused across lifetimes, giving 6,240 distinct trajectories. The table holds topology, two slots/node and \(p=0.5\) fixed. It shows mean completions per slot in \((200,800]\), including service to earlier arrivals.
+
+\begin{center}\small\begin{tabular}{@{}lrrrr@{}}\toprule
+Lifetime & Persistent pressure & Q-CAST & Hybrid & Hybrid minus Q-CAST [95\%]\\\midrule
+10 slots & 0.3056 & 0.5878 & 0.6303 & \(+0.0425\ [0.0394,0.0456]\)\\
+Unlimited & 0.0642 & 0.5878 & 0.4008 & \(-0.1869\ [-0.3102,-0.0636]\)\\\bottomrule
+\end{tabular}\end{center}
+At lifetime 10 the hybrid had \emph{zero immediate cache hits}. In 12,000 measured slots it delivered 6,547 planned pairs and 1,016 proactive pairs at slot end, all of the latter on diagonal \(03\). Q-CAST delivered 7,053 in total. Diagonal \(12\) went unserved in 16/20 hybrid runs, 20/20 Q-CAST runs and 0/20 persistent-pressure runs. Without expiry five hybrid seeds delivered nothing in the window. On the lossy three-slot chain, a cached half occupied the repeater in 10,200 of 12,000 measured slots. Q-CAST reserved a recovery path in 12,000 slots alone and in only 1,800 as the hybrid's planner. Intervals are paired, pointwise and unadjusted across the grid. These three systems compare complete policies, including memory allocation and persistence.
+\par\src{Source records in \rec{evidence/hybrid/main/runs.jsonl.gz}, \rec{paired.csv.gz}, and \rec{evidence/hybrid/mechanisms.json}.}
+
+\subsection{What public silicon-vacancy measurements imply}
+An optical herald certifies an elementary link. A useful network delivery must also meet a fidelity target and match waiting endpoints. The hardware model allocates optical windows in frames measured in seconds and accounts for ports, transfers and memory decay. Its clock is distinct from an abstract opportunity slot. The following inputs can be traced directly to measured devices.
+
+\begin{center}\small\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.26\linewidth}>{\raggedright\arraybackslash}p{.68\linewidth}@{}}\toprule
+Device and observable & Published operating point or modeling assumption\\\midrule
+Remote electron--electron SiV link \cite{knaut} & Middle point in Fig.~2c gives about 0.215 heralds/s and Bell fidelity \(F\simeq0.66\) (plotted one-standard-deviation bar about \(0.02\)). Extended Data Table~1 gives 10 kHz repetition, 34\% duty and a brightness-dependent herald rate.\\
+Remote nuclear storage \cite{knaut} & Fig.~3c shows nuclear--nuclear entanglement stored for up to 1~s with dynamical decoupling. This measures storage under that sequence.\\
+Ion--SiV link \cite{hartung} & Figs.~1c, 2c report \(1.032(11)\) kHz and \(87.9(7)\%\) Bell fidelity on a trapped-ion--SiV link. Assigning that operating point to every diamond edge would be a heterogeneous-link projection.\\\bottomrule
+\end{tabular}\end{center}
+For two independent Werner links of fidelity \(F\), an ideal unpurified swap multiplies visibilities \(w=(4F-1)/3\). At the central SiV--SiV value, \(F_2=(1+3w^2)/4\simeq0.474\) even at zero storage time. The central-value output falls below the Werner entanglement threshold of one half. This calculation uses a digitized mean for elementary pairs measured in the experiment. Network throughput and policy rankings require a separately sourced operating point for every port, memory and transfer assumption. A public-input-only comparison remains open.
+
+\clearpage
+\section{Related work and limits}\label{sec:related}
+\lead{Theorem 1 recovers a known rate.} Krishnamurthy, Suri and Vernon give the finite-buffer matching rate for two exponential inputs in both rate regimes \cite[Sec.~3.1, Eqs.~(1.1), (1.4)]{ksv}. Vardoyan et al.'s finite-buffer quantum switch specializes to two links and equal per-link capacities (even \(M\)) \cite[Sec.~IV.A.2]{vardoyan}. The two-link repeater of Mai et al.\ also allows different capacities. Its constant-rate, no-expiry, perfect-swap, zero-delay case yields the same throughput \cite[Cor.~1, Eq.~(12)]{mai}. Our contribution is to derive the effective interval from \emph{each implemented predicate}. Balancing retains one pair per side and loses two slots of usable width, even for \(u\ne v\).
+
+\lead{Theorem 2 treats stock left after the queue empties.} Iñesta et al.\ optimize mean time to first delivery on homogeneous slotted chains with cutoff and one qubit per repeater side and one per leaf \cite[Secs.~II, IV]{inesta}. Delivery ends their episode. Here a completed swap can persist unclaimed, reverse, and leave a qubit holding the wrong reservation. Swapping deadlock has antecedents \cite[Supplement, Sec.~A.1]{deadlock}. The time for two elementary links, \(\max(X_u,X_v)\), is familiar \cite[Eq.~(7) and following text]{mai}. The additional claim is an explicit absorbing inventory and its eventual hitting probability as a function of offered load.
+
+\lead{Theorem 3 borrows the guard.} Talsma, Iñesta and Wehner choose a second link with a different local qubit orientation in Algorithm~1, step~3.2. They study continuous distribution on regular topologies with cutoff and sufficient storage \cite{talsma}. The earlier Iñesta--Wehner SRS filter tests the \emph{remote partners'} physical adjacency \cite[Alg.~1, step~3.2]{srs}. Beyond this chain the two predicates can disagree. Strict-load stability conditions appear in quantum matching with resource abandonment \cite[Thm.~1]{matching} and adaptive repeater control \cite[Sec.~II.E]{piparo}. Exceptional first services are classical \cite{welch}. Here we identify the actual idle caches, prove the critical classification and rates, and prove that orientation preserves the saturated trajectory of this particular pressure policy.
+
+\lead{What remains open.} Pooling slots, allowing expiry or swap failure, increasing \(D\), and adding demand classes or paths change the dynamics used in these proofs. A fair five-policy comparison still needs corrected balancing, guarded pressure, reset Q-CAST, a guard-matched hybrid and an executable quantum-storage overlay, with the same workload, physical costs and message accounting. The released hybrid uses unguarded pressure. The cycle comparison also lacks its matched balancing arm. Further questions are predictive blocking away from calibration, a hard-slot interpretation of the LP, larger graphs and a public-input physical benchmark. These remain future work.
+
+\smallskip\hrule\smallskip
+\src{\textbf{Source and build.} This report uses the POQI checkout \texttt{ebe7668}. Protocol definitions are in \rec{src/poqi/simulation/sequence_adapter.py} and the neighboring \rec{inventory.py}. The model and its history are in \rec{docs/finite-memory-model.md}. Repository-relative records appear beside each result. The LaTeX source contains the figures and bibliography. Build from the repository root with}\par\smallskip\begingroup\small\verb|tectonic --outdir report report/guarded-pressure.tex|\endgroup
+
+\clearpage
+\appendix
+\section{Effective buffers (proof of Theorem 1)}\label{app:sat}
+\lead{One event, at most one output.} Observe the system just after service. Write \((l,r)\) for elementary counts. We show by induction that there is no end-to-end pair and \(\min(l,r)\le1\). Under pressure, if both counts are positive, both are below their quotas. All three properties hold at the empty start. Without an output, leaves cannot swap. An accepted generation raises a single count by one. If an ordinary center swap is eligible it uses one of each input. Pressure can also swap when a quota fills. After a swap both counts are below quota, their minimum is at most one, and the output count is one. Even the relaxed predicate would need two remaining inputs on \emph{each} side to swap again. If no swap occurs, a minimum above one or (under pressure) a full input facing a positive opposite input would contradict quiescence.
+
+There are still leaf visits before service. The single output cannot satisfy the ordinary test at a leaf. Including its share of the new output, that leaf holds at most its corresponding center quota's worth of qubits because the swap leaves its occupancy unchanged. With \(a,b>0\), both quotas are strictly below \(M\). Neither the leaf nor its sole local reservation is full. A relaxed reversal is therefore impossible. The waiting request consumes the output, giving the induction step. With a zero quota no first swap is possible. Every executed center swap uses opposite-origin elementary inputs. The guard selects the same concrete inputs in the same order. Coupling the generation clocks proves equality of guarded and unguarded pressure trajectories, including completions.
+
+\lead{Offset for balancing.} Both inputs must hold two pairs for a first ordinary swap. If \(a,b\ge2\), both links eventually become positive, and then neither falls below one. After service the minimum is exactly one. The reachable recurrent arms are \((l,1)\), \(1\le l\le a\), and \((1,r)\), \(1\le r\le b\). The difference \(d=l-r\) increases on a left offer except at \(a-1\) and decreases on a right offer except at \(1-b\). Swapping preserves \(d\). The two positive rates connect every state in this interval. If either quota is below two, service is zero.
+
+\lead{Reflection for pressure.} If \(l=a\) in a settled pressure inventory, \(r=0\) because a full left quota facing a positive right input would force a swap. Symmetrically \(r=b\) forces \(l=0\). The leaves have room whenever the center can admit. Thus blocking is exactly at \(d=a\) for left offers and \(d=-b\) for right offers. This projection is a reflected birth--death chain from the first event, even when more than one transient inventory can have the same difference.
+
+\lead{Rate.} On either interval \([L,U]\), stationary balance gives \(\pi_d u=\pi_{d+1}v\). Normalizing gives Eq.~\eqref{eq:rate}. The accepted left count is \(C(t)+l(t)\) and the accepted right count is \(C(t)+r(t)\). Inventory is bounded. By the finite-chain ergodic law, the fraction of time the upper boundary is open tends to \(1-\pi_U\). The independent Poisson clock has that same limiting fraction of offers admitted (equivalently subtract its integrated rate to obtain a martingale of variance at most \(ut\)). Hence \(C(t)/t\to u(1-\pi_U)=v(1-\pi_L)\) almost surely. Increasing \(M\) by two increases both quotas by one. Balancing at \(M+2\) has exactly pressure's interval at \(M\), proving the rate identity. \done
+
+\clearpage
+\section{Reversal of a cached output (proof of Theorem 2)}\label{app:lock}
+Write \(E\) for empty inventory, \(L,R\) for one elementary pair, and \(V\) for one end-to-end pair. Set \(M=2\). From \(E\) a generation gives \(L\) or \(R\). The same side is blocked. The missing side triggers a center swap. A waiting request consumes \(V\), leaving \(E\). With no waiting request \(V\) remains. A request next consumes it and returns the system to \((E,0)\). A right generation next fills the right leaf, where pressure swaps \(V\) with the new pair. The resulting center--left pair still uses the center's \emph{right} origin. Right generation is blocked. The next left generation adds a second center--left pair, and occurs almost surely even if requests arrive first. Both center slots are now occupied, each node has at most one partner, and the requested pair is absent. With no expiry this inventory is absorbing. Left generation at \(V\) gives the mirror wrong-origin pair. The next right generation completes that trap. The generation word left, right, right, left therefore traps with positive probability from empty.
+
+\begin{figure}[h!]\centering\small
+\begin{tabular}{@{}ccc@{}}
+Left then right & Another right & Another left\\[2pt]
+\begin{picture}(120,36)(0,-9)\chainbase\color{accent}\linethickness{.9pt}\qbezier(12,8)(60,41)(108,8)\chainnodes\end{picture}
+&\begin{picture}(120,36)(0,-9)\chainbase\color{accent}\linethickness{.9pt}\qbezier(12,8)(36,35)(60,8)\chainnodes\end{picture}
+&\begin{picture}(120,36)(0,-9)\chainbase\color{accent}\linethickness{.9pt}\qbezier(12,8)(36,20)(60,8)\qbezier(12,8)(36,43)(60,8)\chainnodes\end{picture}\\
+Cached output & Right quota held at C & Both quotas held at C
+\end{tabular}
+\caption{How four generations freeze unguarded pressure while the request queue is empty. Arcs denote stored pairs and gray lines denote physical links. After reversal, the partner seen from C is L, but the center qubit was generated on the right.}\label{fig:trap}
+\end{figure}
+
+\lead{Return while busy.} When the queue stays positive, each completion leaves \(E\). From \(E\), one ordinary service takes \(S=\max(X_u,X_v)\), where \(X_u,X_v\) are independent exponential times to the two next generations. Independent Poisson increments give fresh copies across successive ordinary services. In particular
+\[
+\Prob(S>t)=e^{-ut}+e^{-vt}-e^{-(u+v)t},\qquad
+m=\E S=\frac1u+\frac1v-\frac1{u+v}.
+\]
+View arrivals during a job's service as its children. The number has the mixed Poisson law \(\mathrm{Pois}(\delta S)\) conditional on \(S\). The FIFO clears exactly when the associated Galton--Watson family dies out. Its generating function \(g\) is strictly convex, with \(g(0)>0,\ g(1)=1,\ g'(1)=\delta m\). Iterating \(g\) from zero counts extinction by each generation, so its limit \(z\) is the smallest fixed point. Thus \(z=1\) for \(\delta m\le1\), including equality, and \(0<z<1\) for \(\delta m>1\). Starting instead from \(L\) or \(R\) only replaces the first service by an exponential wait for the missing side, with finitely many children almost surely.
+
+\lead{Exact excursion risk.} Put \(c=u+v,\ k=c+\delta\), and \(\phi(t)=u/(u+t)+v/(v+t)-c/(c+t)\), the Laplace transform of \(S\). Thus \(g(y)=\phi(\delta(1-y))\) and \(z=g(z)\). From \((E,0)\) an excursion ends in a clean return, a trap, or an infinite busy period. For trapping, a virtual pair must form before the first request. Another generation must then beat a request at \(V\). This has probability \(h=\phi(\delta)c/k\). Put \(s=\delta(1-z)\). The probability of an infinite busy period in this excursion is
+\[
+e=\frac{\delta}{k}(1-z)+\frac{u}{k}\frac{\delta}{v+\delta}\frac{s}{v+s}
+                      +\frac{v}{k}\frac{\delta}{u+\delta}\frac{s}{u+s}.
+\]
+The first term starts with a request at \(E\). After a first left generation, a request must beat the missing right generation, ignoring rejected left attempts. The exceptional service then lasts \(X_v\). All its children die out with probability \(\E e^{-sX_v}=v/(v+s)\). Exchange sides for the last term. These exhaust the cases, since the first request comes in finite time and a finite busy period ends at \((E,0)\). Restarting there gives eventual lock probability \(P=h+(1-h-e)P=h/(h+e)\). Since \(h>0\), this is one at or below \(\mu_2=1/m\) and strictly between zero and one above. On escape without lock, the queue is eventually busy forever. \done
+
+\clearpage
+\section{The guarded queue (proof of Theorem 3)}\label{app:queue}
+Every leaf qubit has the same origin, so the guard excludes leaf swaps. At the center only \(L,R\) can occur, one per side. They swap when both are present and the output buffer is empty. With \(V\) present even relaxation would require two pairs per input. The entries below are inventories \emph{after} settling and service. Juxtaposition means simultaneous storage and a subscript denotes positive backlog.
+
+\begin{center}\small
+\begin{tabular}{@{}lccc@{\qquad\quad}lccc@{}}\toprule
+Idle start & Left & Right & Request & Idle start & Left & Right & Request\\\midrule
+\(E\)&\(L\)&\(R\)&\(E_1\)&\(VL\)&\(VL\)&\(VLR\)&\(L\)\\
+\(L\)&\(L\)&\(V\)&\(L_1\)&\(VR\)&\(VLR\)&\(VR\)&\(R\)\\
+\(R\)&\(V\)&\(R\)&\(R_1\)&\(VLR\)&\(VLR\)&\(VLR\)&\(LR\)\\
+\(V\)&\(VL\)&\(VR\)&\(E\)&\(LR\)&\(V\)&\(V\)&\(E\)\\\bottomrule
+\end{tabular}\end{center}
+In \(VLR\), service of \(V\) leaves \(LR\). At the \emph{next} event a rejected generation still triggers \(LR\to V\), or a request triggers the same swap and consumes its output. For \(q\ge1\), only \(E,L,R\) occur. A request increments \(q\), generation at \(E\) supplies its side, and from \(L,R\) only the missing side acts, completing one job into \(E\). The table and these rules close under all events and reach every listed state from \((E,0)\). Successive requests empty an idle cache or enter a busy state. A finite string of alternating generations clears any finite busy queue. Thus the reachable count states communicate. Total event rate \(k\) is finite.
+
+\lead{Return times.} At most two requests can be served from idle stock without generation. Three consecutive request events force a positive queue. Independent three-event blocks have probability \((\delta/k)^3\) of this pattern, so the idle time before return or busy entry has finite mean. A busy period starts with one job in \(E,L\), or \(R\) and clears at \((E,0)\). Appendix~\ref{app:lock}'s family argument applies. For a first service of mean \(x\), subsequent expected generations of service time have means \(x(\delta m)^j,\ j\ge1\), by conditioning on births. Below threshold the total mean is \(x/(1-\delta m)\), proving positive recurrence. At equality extinction is almost sure. With probability \(\delta/k\) the first event at \((E,0)\) starts an ordinary critical family with divergent mean total duration. Thus the mean return time is infinite. Above threshold each clean start has chance at least \((\delta/k)(1-z)>0\) of escaping forever. Every finite busy period returns cleanly. Regeneration implies eventual entry into an infinite busy period almost surely.
+
+\lead{Rates.} Write \(A(t)\) for offered requests, so \(Q=A-C\) and \(A(t)/t\to\delta\) almost surely. Below threshold, finite-mean clean cycles give a last return at \(t-o(t)\). Arrivals since it bound \(Q(t)=o(t)\) by the Poisson strong law. Above threshold the renewal strong law for ordinary services holds from each possible busy start on a common probability-one event. Along the final busy period it gives \(C(t)/t\to1/m\), hence positive linear backlog growth and transience.
+
+At equality set \(W=0\) when idle and \(W=(q-1)m+x_h\) when busy in \(h\), with \(x_E=m,\ x_L=1/v,\ x_R=1/u\). A busy arrival adds \(m\). Generations contribute drift \(-1\). At \(E\) we have \(u(x_L-m)+v(x_R-m)=-1\), and at a partial input the missing side removes \(x_h\). This holds even for \(q=1\). Busy drift is zero. The drift is bounded while idle. Clean cycles have infinite mean length at criticality, hence their count is \(o(t)\) by the renewal law (truncate cycle lengths and then increase the truncation). Idle time in each cycle has finite mean by the three-event bound. The strong law, including one extra cycle to cover the current one, thus gives zero limiting idle fraction. The compensated \(W\) is a martingale with bounded jumps and rate, hence second moment \(O(t)\). Doob's maximal inequality on dyadic intervals and Borel--Cantelli give its ratio to \(t\) tending to zero. Consequently \(W/t\to0\). Bounded \(W-mQ\) and conservation give both critical rates. \done
+
+\clearpage
+\begingroup\small
+\begin{thebibliography}{99}\setlength{\itemsep}{3pt}
+\bibitem{poqi} V. Mutolo, R. Parekh and D. Rubenstein. \href{https://doi.org/10.1145/3772356.3772412}{Path-oblivious entanglement swapping for the quantum Internet}. ACM HotNets, 2025.
+\bibitem{talsma} L. Talsma, Á. G. Iñesta and S. Wehner. \href{https://doi.org/10.1103/PhysRevA.110.022429}{Continuously distributing entanglement in quantum networks with regular topologies}. Phys.\ Rev.\ A 110, 022429, 2024.
+\bibitem{ksv} A. Krishnamurthy, R. Suri and M. Vernon. \href{https://pages.cs.wisc.edu/~vernon/papers/poems.03buzacott.pdf}{Two-moment approximations for throughput and mean queue length of a fork/join station with general inputs from finite populations}. In \emph{Stochastic Modeling and Optimization of Manufacturing Systems and Supply Chains}, pp.~87--126, 2003.
+\bibitem{vardoyan} G. Vardoyan, S. Guha, P. Nain and D. Towsley. \href{https://doi.org/10.1109/TQE.2021.3058058}{On the stochastic analysis of a quantum entanglement distribution switch}. IEEE Trans.\ Quantum Engineering 2, 4101016, 2021.
+\bibitem{mai} V. S. Mai, R. J. La, A. Battou, A. Amlou and C. Nunn. \href{https://arxiv.org/abs/2608.11429}{On the swapping capacity of a quantum repeater}. arXiv:2608.11429, 2026.
+\bibitem{inesta} Á. G. Iñesta, G. Vardoyan, L. Scavuzzo and S. Wehner. \href{https://doi.org/10.1038/s41534-023-00713-9}{Optimal entanglement distribution policies in homogeneous repeater chains with cutoffs}. npj Quantum Information 9, 46, 2023.
+\bibitem{deadlock} L. Gyöngyösi and S. Imre. \href{https://doi.org/10.1038/s41598-020-78960-5}{Resource prioritization and balancing for the quantum Internet}. Scientific Reports 10, 22390, 2020.
+\bibitem{srs} Á. G. Iñesta and S. Wehner. \href{https://doi.org/10.1103/PhysRevA.108.052615}{Performance metrics for the continuous distribution of entanglement in multiuser quantum networks}. Phys.\ Rev.\ A 108, 052615, 2023.
+\bibitem{matching} M. Zubeldia, P. R. Jhunjhunwala and S. T. Maguluri. \href{https://doi.org/10.1287/opre.2023.0032}{Matching queues with abandonments in quantum switches: stability and throughput analysis}. Operations Research 74, 339--355, 2026.
+\bibitem{piparo} N. Lo Piparo, W. J. Munro and K. Nemoto. \href{https://arxiv.org/abs/2603.24874}{Adaptive resource and memory control for stability in quantum entanglement distribution}. arXiv:2603.24874, 2026.
+\bibitem{welch} P. D. Welch. \href{https://doi.org/10.1287/opre.12.5.736}{On a generalized M/G/1 queuing process in which the first customer of each busy period receives exceptional service}. Operations Research 12, 736--752, 1964.
+\bibitem{qcast} S. Shi and C. Qian. \href{https://doi.org/10.1145/3387514.3405853}{Concurrent entanglement routing for quantum networks: model and designs}. ACM SIGCOMM, 2020. \href{https://github.com/sshi27/QuantumRouting/tree/0a0251dd5f38eb1669ff6abe18ab83436ddbba18}{Authors' routing implementation at the revision used here}.
+\bibitem{knaut} C. M. Knaut et al. \href{https://doi.org/10.1038/s41586-024-07252-z}{Entanglement of nanophotonic quantum memory nodes in a telecom network}. Nature 629, 573--578, 2024.
+\bibitem{hartung} L. Hartung et al. \href{https://arxiv.org/abs/2610.10705v1}{Quantum networking at the speed of quantum computation: kilohertz entanglement in a heterogeneous quantum system}. arXiv:2610.10705v1, 2026.
+\end{thebibliography}\endgroup
+\end{document}
