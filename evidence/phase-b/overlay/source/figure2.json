@@ -1,0 +1,893 @@
+{
+  "source": "https://arxiv.org/html/2212.01694v1",
+  "pdf_sha256": "f23beb605a1fc2f742340fa4291cc3ac35856b1534bc1e3d3e09d5cecd3fae7a",
+  "section": "II-B Figure 2; III-A (2)-(8); III-C (11)",
+  "policy": "perfect-foresight fractional oracle, excluded from the matched arms",
+  "numeric_inputs": "chosen for this check; Figure 2 specifies the graph and path identities",
+  "routes": [
+    "direct via 3",
+    "direct via 4",
+    "virtual via stored 2-3-5",
+    "virtual via stored 2-4-5",
+    "stock via 3",
+    "stock via 4"
+  ],
+  "edge_capacity": {
+    "1,2": 4,
+    "2,3": 1,
+    "3,5": 1,
+    "2,4": 1,
+    "4,5": 1,
+    "5,6": 4
+  },
+  "delta": 1,
+  "purification": 1,
+  "pulse": {
+    "feasible": true,
+    "scipy_status": 0,
+    "demand": [
+      0,
+      4
+    ],
+    "storage_capacity": 2,
+    "delay_swaps": 10.0,
+    "allocations": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "stock_at_boundaries": [
+      [
+        -0.0,
+        -0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "max_balance_residual": 0.0,
+    "max_capacity_violation": 0.0
+  },
+  "no_stock": {
+    "feasible": false,
+    "scipy_status": 2,
+    "demand": [
+      0,
+      4
+    ],
+    "storage_capacity": 0
+  },
+  "pulse_at_start": {
+    "feasible": false,
+    "scipy_status": 2,
+    "demand": [
+      4,
+      0
+    ],
+    "storage_capacity": 2
+  },
+  "fractional": {
+    "feasible": true,
+    "scipy_status": 0,
+    "demand": [
+      0,
+      3.5
+    ],
+    "storage_capacity": 2,
+    "delay_swaps": 8.5,
+    "allocations": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "stock_at_boundaries": [
+      [
+        -0.0,
+        -0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "max_balance_residual": 0.0,
+    "max_capacity_violation": 0.0
+  },
+  "two_requests_with_stock": {
+    "feasible": true,
+    "scipy_status": 0,
+    "demand": [
+      0,
+      2
+    ],
+    "storage_capacity": 2,
+    "delay_swaps": 4.0,
+    "allocations": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "stock_at_boundaries": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "max_balance_residual": 0.0,
+    "max_capacity_violation": 0.0
+  },
+  "two_requests_direct": {
+    "feasible": true,
+    "scipy_status": 0,
+    "demand": [
+      0,
+      2
+    ],
+    "storage_capacity": 0,
+    "delay_swaps": 6.0,
+    "allocations": [
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "stock_at_boundaries": [
+      [
+        -0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "max_balance_residual": 0.0,
+    "max_capacity_violation": 0.0
+  },
+  "integral_hard_slot_replay": {
+    "memory": 8,
+    "cutoff": 2,
+    "initial_stock": 0,
+    "slots": [
+      {
+        "jobs": [
+          {
+            "route": 4,
+            "kind": "stock",
+            "nodes": [
+              2,
+              3,
+              5
+            ],
+            "full_path": [
+              2,
+              3,
+              5
+            ],
+            "lanes": [
+              4,
+              5
+            ],
+            "stock_id": null,
+            "output": 4
+          },
+          {
+            "route": 5,
+            "kind": "stock",
+            "nodes": [
+              2,
+              4,
+              5
+            ],
+            "full_path": [
+              2,
+              4,
+              5
+            ],
+            "lanes": [
+              6,
+              7
+            ],
+            "stock_id": null,
+            "output": 5
+          }
+        ],
+        "reserved": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "heralds": {
+          "4": [
+            2,
+            3
+          ],
+          "5": [
+            3,
+            5
+          ],
+          "6": [
+            2,
+            4
+          ],
+          "7": [
+            4,
+            5
+          ]
+        },
+        "swaps": [
+          {
+            "kind": "swap",
+            "tick": 1,
+            "pivot": 3,
+            "removed": [
+              0,
+              1
+            ],
+            "created": [
+              {
+                "id": 4,
+                "endpoints": [
+                  2,
+                  5
+                ],
+                "admitted_tick": 1,
+                "deadline_tick": 3,
+                "parents": [
+                  0,
+                  1
+                ],
+                "origins": [
+                  {
+                    "node": 2,
+                    "neighbor": 3
+                  },
+                  {
+                    "node": 5,
+                    "neighbor": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 1,
+            "pivot": 4,
+            "removed": [
+              2,
+              3
+            ],
+            "created": [
+              {
+                "id": 5,
+                "endpoints": [
+                  2,
+                  5
+                ],
+                "admitted_tick": 1,
+                "deadline_tick": 3,
+                "parents": [
+                  2,
+                  3
+                ],
+                "origins": [
+                  {
+                    "node": 2,
+                    "neighbor": 4
+                  },
+                  {
+                    "node": 5,
+                    "neighbor": 4
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "consumed": [],
+        "remaining": 2
+      },
+      {
+        "jobs": [
+          {
+            "route": 0,
+            "kind": "direct",
+            "nodes": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "full_path": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "lanes": [
+              0,
+              4,
+              5,
+              8
+            ],
+            "stock_id": null,
+            "output": 20
+          },
+          {
+            "route": 1,
+            "kind": "direct",
+            "nodes": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "full_path": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "lanes": [
+              1,
+              6,
+              7,
+              9
+            ],
+            "stock_id": null,
+            "output": 23
+          },
+          {
+            "route": 2,
+            "kind": "virtual",
+            "nodes": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "full_path": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "lanes": [
+              2,
+              10
+            ],
+            "stock_id": 4,
+            "output": 25
+          },
+          {
+            "route": 3,
+            "kind": "virtual",
+            "nodes": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "full_path": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "lanes": [
+              3,
+              11
+            ],
+            "stock_id": 5,
+            "output": 27
+          }
+        ],
+        "reserved": [
+          4,
+          8,
+          2,
+          2,
+          8,
+          4
+        ],
+        "heralds": {
+          "0": [
+            1,
+            2
+          ],
+          "4": [
+            2,
+            3
+          ],
+          "5": [
+            3,
+            5
+          ],
+          "8": [
+            5,
+            6
+          ],
+          "1": [
+            1,
+            2
+          ],
+          "6": [
+            2,
+            4
+          ],
+          "7": [
+            4,
+            5
+          ],
+          "9": [
+            5,
+            6
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "10": [
+            5,
+            6
+          ],
+          "3": [
+            1,
+            2
+          ],
+          "11": [
+            5,
+            6
+          ]
+        },
+        "swaps": [
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 2,
+            "removed": [
+              6,
+              7
+            ],
+            "created": [
+              {
+                "id": 18,
+                "endpoints": [
+                  1,
+                  3
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 4,
+                "parents": [
+                  6,
+                  7
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 3,
+                    "neighbor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 3,
+            "removed": [
+              18,
+              8
+            ],
+            "created": [
+              {
+                "id": 19,
+                "endpoints": [
+                  1,
+                  5
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 4,
+                "parents": [
+                  18,
+                  8
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 5,
+                    "neighbor": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 5,
+            "removed": [
+              19,
+              9
+            ],
+            "created": [
+              {
+                "id": 20,
+                "endpoints": [
+                  1,
+                  6
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 4,
+                "parents": [
+                  19,
+                  9
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 6,
+                    "neighbor": 5
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 2,
+            "removed": [
+              10,
+              11
+            ],
+            "created": [
+              {
+                "id": 21,
+                "endpoints": [
+                  1,
+                  4
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 4,
+                "parents": [
+                  10,
+                  11
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 4,
+                    "neighbor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 4,
+            "removed": [
+              21,
+              12
+            ],
+            "created": [
+              {
+                "id": 22,
+                "endpoints": [
+                  1,
+                  5
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 4,
+                "parents": [
+                  21,
+                  12
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 5,
+                    "neighbor": 4
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 5,
+            "removed": [
+              22,
+              13
+            ],
+            "created": [
+              {
+                "id": 23,
+                "endpoints": [
+                  1,
+                  6
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 4,
+                "parents": [
+                  22,
+                  13
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 6,
+                    "neighbor": 5
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 2,
+            "removed": [
+              14,
+              4
+            ],
+            "created": [
+              {
+                "id": 24,
+                "endpoints": [
+                  1,
+                  5
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 3,
+                "parents": [
+                  14,
+                  4
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 5,
+                    "neighbor": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 5,
+            "removed": [
+              24,
+              15
+            ],
+            "created": [
+              {
+                "id": 25,
+                "endpoints": [
+                  1,
+                  6
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 3,
+                "parents": [
+                  24,
+                  15
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 6,
+                    "neighbor": 5
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 2,
+            "removed": [
+              16,
+              5
+            ],
+            "created": [
+              {
+                "id": 26,
+                "endpoints": [
+                  1,
+                  5
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 3,
+                "parents": [
+                  16,
+                  5
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 5,
+                    "neighbor": 4
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "swap",
+            "tick": 2,
+            "pivot": 5,
+            "removed": [
+              26,
+              17
+            ],
+            "created": [
+              {
+                "id": 27,
+                "endpoints": [
+                  1,
+                  6
+                ],
+                "admitted_tick": 2,
+                "deadline_tick": 3,
+                "parents": [
+                  26,
+                  17
+                ],
+                "origins": [
+                  {
+                    "node": 1,
+                    "neighbor": 2
+                  },
+                  {
+                    "node": 6,
+                    "neighbor": 5
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "consumed": [
+          {
+            "id": 20,
+            "deadline": 4,
+            "oldest_physical_birth": 2
+          },
+          {
+            "id": 23,
+            "deadline": 4,
+            "oldest_physical_birth": 2
+          },
+          {
+            "id": 25,
+            "deadline": 3,
+            "oldest_physical_birth": 1
+          },
+          {
+            "id": 27,
+            "deadline": 3,
+            "oldest_physical_birth": 1
+          }
+        ],
+        "remaining": 0
+      }
+    ]
+  }
+}

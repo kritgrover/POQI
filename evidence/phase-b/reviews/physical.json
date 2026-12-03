@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checked": 328,
+  "archive_matches": 136,
+  "causal_challenges": {
+    "future_demand": 21,
+    "unrevealed_outcome": 21
+  },
+  "arms": {
+    "balancing": 48,
+    "guarded": 48,
+    "guarded_hybrid": 48,
+    "hybrid": 48,
+    "overlay": 48,
+    "poqi": 48,
+    "qcast": 40
+  },
+  "totals": {
+    "slots": 262400,
+    "attempts": 941554,
+    "failures": 473307,
+    "swaps": 207522,
+    "expiry": 18783,
+    "completions": 104873
+  }
+}

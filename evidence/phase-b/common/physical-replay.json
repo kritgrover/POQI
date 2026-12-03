@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "stages": {
+    "baseline": 136,
+    "policies": 144,
+    "overlay": 48
+  },
+  "distinct_trajectories": 328,
+  "slots": 262400,
+  "source_sha256": {
+    "scripts/phase_b_common.py": "a2cc92fb1858fabae918a859fd65d42c4eb1f4e3b143c4f6c839c92bdc90e9e7",
+    "scripts/phase_b_overlay.py": "23c43d39fe2c04f5cb8ae0750442470d7b84ec23b1f8036bb3cdc0c4b29147b9",
+    "scripts/phase_b_overlay_audit.py": "8d3f8ea455673db599ab58a9b8fa7a56af1fe8f656e9553f32eb4ba0fdca90b2",
+    "scripts/phase_b_overlay_source.py": "ed8c81bbf6d63fd249af97f0c5a639eee0e8859b932c9cac809da8e43b9e2cc3",
+    "scripts/phase_b_messages.py": "2dc20ca7c3da3d84bf7c067731878b9a549abbfd9470674682b1e71e056c096e",
+    "scripts/qcast_hybrid_engine.py": "987be4980c798a36420b51f1494ad21c743699e5c7235c48681744105c15ad5c",
+    "scripts/qcast_hybrid_audit.py": "feda7354a73444b111ba9bc4d2e89067b6e56c342e970ed149065f697f8b8a95",
+    "scripts/qcast_hybrid_study.py": "0ed79e8a8ad5fa93a38b214172ab68125fc32d01dfdc48daec77b9268a33dd18",
+    "scripts/qcast_poqi.py": "19086ec644b33708b6676d4346fb14c5313b56ae87d827bfcceb1fbd1929e193",
+    "scripts/qcast/HybridBridge.kt": "36dc1f7cf8d224d5950fc62542261e07b4c7a29aadecae81c0b0621dc248fe24",
+    "scripts/qcast_concurrent.py": "dfc080489fd6ce9cdf19586dbe270eb1a649a102ff5fff8a4dcdfbd17f2d9dc8",
+    "scripts/qcast_pilot.py": "fb2de69d4757ac1668ed54ec8816def712f053eb6b1294465002427a909aa818",
+    "src/poqi/simulation/inventory.py": "971f71d3b0397f310de7f5624c23f009ec45db1ea43af3f1c57ddd71f4117d22",
+    "src/poqi/simulation/sequence_adapter.py": "8ea5b06fb8cc39fef6aeab4e8fab43efeeb965a2ce6fe1c403d9181f17db3448"
+  },
+  "release_sha256": {
+    "runs.jsonl.gz": "2abb0c711f32802be61178622e805bb99b831e7711479d9154b563798f26c4c4",
+    "cells.csv.gz": "1ddfc2ecf090144845bfec7ff89ccf81fb4a1694c3dc99c641e6ad2d6b8543a8",
+    "paired.csv.gz": "6209fb9b22b4d5a3440805d9439e817adf004101ed6ddc4ad90f07e7c448470c",
+    "protocol.json": "94bbdcfdf2cb0ca7b13d5524d284f5404cb0194aef1e8df42f3406ddf3dbd46c"
+  }
+}

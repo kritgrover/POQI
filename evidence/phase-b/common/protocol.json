@@ -1,0 +1,91 @@
+{
+  "cells": [
+    {
+      "topology": "chain",
+      "memory": 2,
+      "p": 0.5,
+      "cutoff": 10,
+      "scenario": "standard"
+    },
+    {
+      "topology": "chain",
+      "memory": 4,
+      "p": 0.5,
+      "cutoff": 10,
+      "scenario": "standard"
+    },
+    {
+      "topology": "diamond",
+      "memory": 2,
+      "p": 0.5,
+      "cutoff": 10,
+      "scenario": "standard"
+    },
+    {
+      "topology": "diamond",
+      "memory": 2,
+      "p": 0.5,
+      "cutoff": null,
+      "scenario": "standard"
+    },
+    {
+      "topology": "diamond",
+      "memory": 4,
+      "p": 0.5,
+      "cutoff": 10,
+      "scenario": "standard"
+    },
+    {
+      "topology": "cycle",
+      "memory": 4,
+      "p": 0.5,
+      "cutoff": 10,
+      "scenario": "sparse"
+    }
+  ],
+  "seeds": [
+    9271,
+    9272,
+    9273,
+    9274,
+    9275,
+    9276,
+    9277,
+    9278
+  ],
+  "warmup": 200,
+  "horizon": 800,
+  "primary_arms": [
+    "balancing",
+    "guarded",
+    "qcast",
+    "guarded_hybrid",
+    "overlay"
+  ],
+  "regression_controls": [
+    "hybrid",
+    "poqi"
+  ],
+  "lanes_per_edge": 2,
+  "q": 1,
+  "D": 1,
+  "clock": "Unit slots. Arrivals visible at next start. Start cache service; commit physical attempts; reveal link outcomes, expire old inventory, settle swaps, end service. One-use per-pair FIFO.",
+  "demand": {
+    "chain": {
+      "0,2": 0.75
+    },
+    "diamond": {
+      "0,3": 0.5,
+      "0,1": 0.25,
+      "1,2": 0.15
+    },
+    "cycle": {
+      "0,4": 0.12,
+      "1,5": 0.08
+    }
+  },
+  "inputs": "Common physical topology, p=.5, memory/lanes, stationary Poisson means and current visible requests. No future request realization or trial outcomes. Path-oblivious caches use demand for matching only; the native planner sees active distinct classes.",
+  "estimand": "One observation per seed. Service times in (200,800]; attempted slots [200,800); arrival cohort [200,800) observed to 800; nominal demand = rate x 600. Paired two-sided 95% Student t intervals are descriptive and pointwise. Archived design seeds reused for exact regression, no holdout or population ranking.",
+  "qcast": "Pinned 0a0251dd5f38eb1669ff6abe18ab83436ddbba18; native reset shared across lifetimes at fixed memory and seed.",
+  "historical_equality": "Exact SHA-256 of the entire uncompressed trajectory against the public seed release."
+}

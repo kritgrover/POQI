@@ -1,0 +1,414 @@
+{
+  "status": "passed",
+  "seed": 17,
+  "cases": {
+    "chain": {
+      "physical": {
+        "reserved": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "heralds": [
+          2,
+          2
+        ],
+        "completed": [
+          1,
+          0
+        ],
+        "expired": [
+          0,
+          0
+        ],
+        "swaps": [
+          1,
+          1
+        ],
+        "remaining": [
+          0,
+          1
+        ],
+        "discarded": [
+          0,
+          0
+        ]
+      },
+      "selected": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "successful": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "ledger": {
+        "by_category": {
+          "discovery": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "demand": {
+            "messages": 1,
+            "bytes": 24,
+            "hops": 2,
+            "byte_hops": 48
+          },
+          "advertisement": {
+            "messages": 4,
+            "bytes": 96,
+            "hops": 6,
+            "byte_hops": 144
+          },
+          "reservation": {
+            "messages": 6,
+            "bytes": 180,
+            "hops": 8,
+            "byte_hops": 240
+          },
+          "reply": {
+            "messages": 6,
+            "bytes": 96,
+            "hops": 8,
+            "byte_hops": 128
+          },
+          "herald": {
+            "messages": 6,
+            "bytes": 96,
+            "hops": 6,
+            "byte_hops": 96
+          },
+          "swap_command": {
+            "messages": 2,
+            "bytes": 48,
+            "hops": 2,
+            "byte_hops": 48
+          },
+          "swap_outcome": {
+            "messages": 2,
+            "bytes": 32,
+            "hops": 2,
+            "byte_hops": 32
+          },
+          "invalidation": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "release": {
+            "messages": 1,
+            "bytes": 20,
+            "hops": 2,
+            "byte_hops": 40
+          }
+        },
+        "total": {
+          "messages": 28,
+          "bytes": 592,
+          "hops": 36,
+          "byte_hops": 776
+        },
+        "full_setup": {
+          "messages": 4,
+          "bytes": 64,
+          "hops": 4,
+          "byte_hops": 64
+        }
+      }
+    },
+    "diamond": {
+      "physical": {
+        "reserved": [
+          [
+            2,
+            2,
+            2,
+            2
+          ]
+        ],
+        "heralds": [
+          2
+        ],
+        "completed": [
+          0
+        ],
+        "expired": [
+          0
+        ],
+        "swaps": [
+          0
+        ],
+        "remaining": [
+          0
+        ],
+        "discarded": [
+          2
+        ]
+      },
+      "selected": [
+        [
+          0,
+          2,
+          4,
+          6
+        ]
+      ],
+      "successful": [
+        [
+          4,
+          6
+        ]
+      ],
+      "ledger": {
+        "by_category": {
+          "discovery": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "demand": {
+            "messages": 1,
+            "bytes": 24,
+            "hops": 2,
+            "byte_hops": 48
+          },
+          "advertisement": {
+            "messages": 3,
+            "bytes": 72,
+            "hops": 4,
+            "byte_hops": 96
+          },
+          "reservation": {
+            "messages": 4,
+            "bytes": 136,
+            "hops": 6,
+            "byte_hops": 204
+          },
+          "reply": {
+            "messages": 4,
+            "bytes": 64,
+            "hops": 6,
+            "byte_hops": 96
+          },
+          "herald": {
+            "messages": 6,
+            "bytes": 96,
+            "hops": 6,
+            "byte_hops": 96
+          },
+          "swap_command": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "swap_outcome": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "invalidation": {
+            "messages": 4,
+            "bytes": 64,
+            "hops": 6,
+            "byte_hops": 96
+          },
+          "release": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          }
+        },
+        "total": {
+          "messages": 22,
+          "bytes": 456,
+          "hops": 30,
+          "byte_hops": 636
+        },
+        "full_setup": {
+          "messages": 8,
+          "bytes": 128,
+          "hops": 8,
+          "byte_hops": 128
+        }
+      }
+    },
+    "cycle": {
+      "physical": {
+        "reserved": [
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        ],
+        "heralds": [
+          8,
+          0
+        ],
+        "completed": [
+          0,
+          0
+        ],
+        "expired": [
+          0,
+          8
+        ],
+        "swaps": [
+          0,
+          0
+        ],
+        "remaining": [
+          8,
+          0
+        ],
+        "discarded": [
+          0,
+          0
+        ]
+      },
+      "selected": [
+        [
+          1,
+          9,
+          4,
+          10,
+          13,
+          7,
+          15,
+          3
+        ],
+        []
+      ],
+      "successful": [
+        [
+          1,
+          9,
+          4,
+          10,
+          13,
+          7,
+          15,
+          3
+        ],
+        []
+      ],
+      "ledger": {
+        "by_category": {
+          "discovery": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "demand": {
+            "messages": 1,
+            "bytes": 24,
+            "hops": 4,
+            "byte_hops": 96
+          },
+          "advertisement": {
+            "messages": 14,
+            "bytes": 504,
+            "hops": 32,
+            "byte_hops": 1152
+          },
+          "reservation": {
+            "messages": 14,
+            "bytes": 420,
+            "hops": 32,
+            "byte_hops": 960
+          },
+          "reply": {
+            "messages": 14,
+            "bytes": 224,
+            "hops": 32,
+            "byte_hops": 512
+          },
+          "herald": {
+            "messages": 14,
+            "bytes": 224,
+            "hops": 23,
+            "byte_hops": 368
+          },
+          "swap_command": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "swap_outcome": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          },
+          "invalidation": {
+            "messages": 14,
+            "bytes": 224,
+            "hops": 32,
+            "byte_hops": 512
+          },
+          "release": {
+            "messages": 0,
+            "bytes": 0,
+            "hops": 0,
+            "byte_hops": 0
+          }
+        },
+        "total": {
+          "messages": 71,
+          "bytes": 1620,
+          "hops": 155,
+          "byte_hops": 3600
+        },
+        "full_setup": {
+          "messages": 16,
+          "bytes": 256,
+          "hops": 16,
+          "byte_hops": 256
+        }
+      }
+    }
+  }
+}

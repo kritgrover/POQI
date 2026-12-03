@@ -1,0 +1,89 @@
+{
+  "protocol": "Matched_Protocol.md",
+  "source_sha256_lf": {
+    "Matched_Protocol.md": "d47b98556f07d2c9816aae6fd2e0929e48c9cc5b7db5b064b0041fb1d44196f7",
+    "scripts/matched_srs.py": "4f2b046c3e12fa4df4b5e2614e0c5c57a82323f1eafba9e9d7a69146e7411804",
+    "scripts/srs_protocol.py": "ca3a56adc3270bafffd8dd1a45a811cb2a28eeb286a9f453440b167db4ac3cda",
+    "src/poqi/simulation/inventory.py": "f61fbb164a0c64f5a7e6c1ee65e95881e7a681e89b6f632bcda5a12eff04d17a",
+    "src/poqi/simulation/sequence_adapter.py": "97125b138add24bae63ce566ef62f4476871c1043149b64051c714fa1dc9b874"
+  },
+  "cells": {
+    "n8-m2-t10-bg0-p0.5-s1-load0.1": {
+      "nodes": 8,
+      "slots": 2,
+      "lifetime": 10,
+      "background": 0.0,
+      "generation": 0.5,
+      "swap_success": 1.0,
+      "load": 0.1
+    },
+    "n8-m4-t10-bg0-p0.5-s1-load0.1": {
+      "nodes": 8,
+      "slots": 4,
+      "lifetime": 10,
+      "background": 0.0,
+      "generation": 0.5,
+      "swap_success": 1.0,
+      "load": 0.1
+    },
+    "n12-m2-t10-bg0-p0.5-s1-load0.1": {
+      "nodes": 12,
+      "slots": 2,
+      "lifetime": 10,
+      "background": 0.0,
+      "generation": 0.5,
+      "swap_success": 1.0,
+      "load": 0.1
+    },
+    "n12-m4-t10-bg0-p0.5-s1-load0.1": {
+      "nodes": 12,
+      "slots": 4,
+      "lifetime": 10,
+      "background": 0.0,
+      "generation": 0.5,
+      "swap_success": 1.0,
+      "load": 0.1
+    }
+  },
+  "seeds": [
+    12101,
+    12102,
+    12103,
+    12104,
+    12105,
+    12106,
+    12107,
+    12108,
+    12109,
+    12110,
+    12111,
+    12112
+  ],
+  "arms": [
+    [
+      "balancing",
+      "balancing",
+      1.0
+    ],
+    [
+      "pre_drop",
+      "pressure_pre_drop",
+      1.0
+    ],
+    [
+      "pressure",
+      "pressure_oriented",
+      1.0
+    ],
+    [
+      "srs50",
+      "srs",
+      0.5
+    ]
+  ],
+  "slots": 2000,
+  "measure_from": 500,
+  "followup_slots": 50,
+  "rows": 192,
+  "python": "3.12.14"
+}
