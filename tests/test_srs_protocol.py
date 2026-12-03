@@ -53,6 +53,29 @@ def test_srs_failure_consumes_inputs_and_invalidates_composed_output():
     assert not sim.backend.links
 
 
+@pytest.mark.parametrize("slots,success,swaps,served", [(2, 1, 0, 0), (4, 1, 1, 1), (4, 0, 1, 0)])
+def test_corrected_balancing_first_swap_and_fallible_inputs(slots, success, swaps, served):
+    # At pivot 1, one elementary pair from each origin fails ordinary
+    # balancing's threshold. A second pair on *each* side permits one swap.
+    edges = ((0, 1), (1, 2))
+    sim = protocol(edges, slots=slots, policy="balancing", swap_success=success, cutoff=3)
+    assert sim.step(0, outcomes(edges, edges), [(0, 2)] * 2) == []
+    assert len(sim.step(1, outcomes(edges, edges))) == served
+    assert sim.counters["swaps"] == swaps
+    assert sim.counters["dropped"] == 0
+    assert sim.counters["attempts"] == (4 if slots == 4 else 2)
+    assert sim.pending == 2 - served
+    inventory = sim.backend.inventory
+    inventory.validate()
+    assert len(inventory.pairs) == 2
+    deadlines = {p.deadline for p in inventory.pairs.values()}
+    assert deadlines == ({4} if slots == 4 else {3})
+    for tick in range(2, 5):
+        sim.step(tick, outcomes(edges, ()))
+        inventory.validate()
+    assert not inventory.pairs and sim.counters["expired"] == 2
+
+
 def test_srs_closed_cycle_competing_swaps_consume_all_physical_qubits():
     edges = ((0, 1), (1, 2), (2, 3), (0, 3))
     sim = protocol(edges)
