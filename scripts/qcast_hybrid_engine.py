@@ -1,4 +1,4 @@
-"""Three matched slotted policies with a cache-first, residual-capacity Q-CAST arm."""
+"""Matched slotted policies with cache-first, residual-physical Q-CAST planning."""
 
 import base64
 from collections import Counter, OrderedDict, deque
@@ -22,7 +22,7 @@ from scripts.qcast_concurrent import serve_requests
 from scripts.qcast_poqi import PoqiOpportunityArm
 
 
-ARMS = ("poqi", "qcast", "hybrid")
+ARMS = ("poqi", "qcast", "hybrid", "balancing", "guarded", "guarded_hybrid")
 BRIDGE = pilot.ROOT / "scripts/qcast/HybridBridge.kt"
 
 
@@ -297,8 +297,11 @@ def run_trajectory(name, memory, p, seed, arm, horizon, bridge, *, cutoff=None, 
     graph, _, _, default_demand, channels = specification(name, lanes)
     demand = default_demand if demand is None else demand
     config = topology_text(name, memory, p, lanes)
-    cache = PoqiOpportunityArm(graph, memory, "pressure_relaxed", True, cutoff)
-    use_cache, use_planner = arm != "qcast", arm != "poqi"
+    policy = {"guarded": "pressure_oriented", "guarded_hybrid": "pressure_oriented",
+              "balancing": "balancing"}.get(arm, "pressure_relaxed")
+    cache = PoqiOpportunityArm(graph, memory, policy, True, cutoff)
+    use_cache = arm != "qcast"
+    use_planner = arm in {"qcast", "hybrid", "guarded_hybrid"}
     if use_planner and bridge is None:
         raise ValueError("native bridge required for planned routing")
     if use_planner:

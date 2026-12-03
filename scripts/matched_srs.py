@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict, dataclass, replace
+from functools import partial
 import gzip
 import hashlib
 from itertools import combinations, product
@@ -25,6 +26,7 @@ ARMS = (
     ("pressure", "pressure_oriented", 1.0), ("pre_drop", "pressure_pre_drop", 1.0),
     ("post_drop", "pressure_post_drop", 1.0),
 )
+CYCLE_COMPARISON = (("balancing", "balancing", 1.0), ARMS[4], ARMS[3], ARMS[1])
 
 
 @dataclass(frozen=True)
@@ -145,11 +147,11 @@ def sum_classes(pairs, length):
     return totals
 
 
-def run_block(task):
+def run_block(task, arms=ARMS):
     cell, seed = task
     edges, core, rates, by_pair, clocks, fingerprint = workload(cell, seed, HORIZON)
     rows = []
-    for arm, policy, swap_attempt in ARMS:
+    for arm, policy, swap_attempt in arms:
         engine = SlottedProtocol(edges, cell.slots, policy=policy, seed=seed,
                                  cutoff=cell.lifetime, max_length=cell.nodes - 1,
                                  swap_success=cell.swap_success, swap_attempt=swap_attempt)
@@ -178,8 +180,9 @@ def run_block(task):
                      "core": sum_classes([r for r in pair_rows if r["core"]], HORIZON-WARMUP),
                      "background": sum_classes([r for r in pair_rows if not r["core"]], HORIZON-WARMUP),
                      "pairs": pair_rows})
-    if cell.generation == 1:
-        before, after = rows[-2:]
+    indexed = {row["arm"]: row for row in rows}
+    if cell.generation == 1 and {"pre_drop", "post_drop"} <= indexed.keys():
+        before, after = indexed["pre_drop"], indexed["post_drop"]
         if before["pairs"] != after["pairs"] or before["counts"] != after["counts"]:
             raise AssertionError("pre- and post-success recovery must coincide on lossless links")
     return rows
@@ -193,29 +196,34 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--phase-b", action="store_true",
+                        help="run the four-arm sparse cycle comparison at 8/12 nodes and 2/4 slots")
     args = parser.parse_args()
     if args.output.exists():
         parser.error("choose a new output directory")
     args.output.mkdir(parents=True)
-    tasks = list(product(design(), SEEDS))
+    cells = ([Scenario(nodes=n, slots=m) for n, m in product((8, 12), (2, 4))]
+             if args.phase_b else design())
+    arms = CYCLE_COMPARISON if args.phase_b else ARMS
+    tasks = list(product(cells, SEEDS))
     sources = ["Matched_Protocol.md", "scripts/matched_srs.py", "scripts/srs_protocol.py",
                "src/poqi/simulation/inventory.py", "src/poqi/simulation/sequence_adapter.py"]
     fingerprints = {p: source_digest(ROOT/p) for p in sources}
-    partial = args.output / "runs.partial"
-    with partial.open("wb") as target, gzip.GzipFile(filename="", fileobj=target, mode="wb", mtime=0) as compressed:
+    partial_path = args.output / "runs.partial"
+    with partial_path.open("wb") as target, gzip.GzipFile(filename="", fileobj=target, mode="wb", mtime=0) as compressed:
         with ProcessPoolExecutor(args.workers) as pool:
-            for index, rows in enumerate(pool.map(run_block, tasks), 1):
+            for index, rows in enumerate(pool.map(partial(run_block, arms=arms), tasks), 1):
                 for row in rows:
                     compressed.write((json.dumps(row, separators=(",", ":"), allow_nan=False) + "\n").encode())
                 if index % 24 == 0:
                     print(f"{index}/{len(tasks)} paired blocks", flush=True)
     if fingerprints != {p: source_digest(ROOT/p) for p in sources}:
         raise RuntimeError("an experiment input changed during execution")
-    partial.rename(args.output / "runs.jsonl.gz")
+    partial_path.rename(args.output / "runs.jsonl.gz")
     manifest = {"protocol": "Matched_Protocol.md", "source_sha256_lf": fingerprints,
-                "cells": {c.name: asdict(c) for c in design()}, "seeds": SEEDS,
-                "arms": ARMS, "slots": HORIZON, "measure_from": WARMUP, "followup_slots": TAU,
-                "rows": len(tasks)*len(ARMS), "python": platform.python_version()}
+                "cells": {c.name: asdict(c) for c in cells}, "seeds": SEEDS,
+                "arms": arms, "slots": HORIZON, "measure_from": WARMUP, "followup_slots": TAU,
+                "rows": len(tasks)*len(arms), "python": platform.python_version()}
     (args.output / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
 
