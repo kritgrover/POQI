@@ -40,7 +40,7 @@ $release = 'evidence/phase-b-reproduction'
 & $py -B -m scripts.phase_b_reconcile cycle "$release/reviews/numerical-cycle.json" --cycle "$release/cycle"
 & $py -B -m scripts.phase_b_reconcile common "$release/reviews/numerical-common.json" --common "$release/common" --raw "$out/common/raw"
 & $py -B evidence/phase-b/reviews/check_fairness.py "$out/common/raw" "$release/reviews/physical.json" --build "$out/native/build"
-& $py -B -m scripts.phase_b_verify_display "$release/reviews/numerical-display.json"
+& $py -B -m scripts.phase_b_verify_display "$release/reviews/numerical-display.json" --evidence-root "$release"
 $env:QCAST_HYBRID_BUILD = (Resolve-Path "$out/native/build").Path
 $env:QCAST_PILOT_BUILD = (Resolve-Path "$out/legacy/build").Path
 $env:QCAST_VALIDATION_DIR = (Resolve-Path "$out/reference").Path

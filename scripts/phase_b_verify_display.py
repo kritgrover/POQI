@@ -91,9 +91,11 @@ def audit_common(base):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",type=Path)
+    parser.add_argument("--evidence-root", type=Path, metavar="PATH", default=ROOT / "evidence" / "phase-b",
+                        help="Phase B release directory containing the cycle and common tables")
     args=parser.parse_args()
-    result = audit_cycle(ROOT/"evidence/phase-b/cycle")
-    result.update(audit_common(ROOT/"evidence/phase-b/common"))
+    result = audit_cycle(args.evidence_root / "cycle")
+    result.update(audit_common(args.evidence_root / "common"))
     with args.output.open("x",encoding="utf8") as f:
         json.dump(result, f, indent=2)
         f.write("\n")
