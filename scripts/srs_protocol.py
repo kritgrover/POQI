@@ -136,11 +136,10 @@ class _RandomSwap:
 
 
 class _Pressure:
-    """The production oriented pressure selector and serial settling loop."""
+    """The production balancing/pressure selectors and serial settling loop."""
 
     _under_pressure = _SequenceSimulation._under_pressure
     _oriented_inputs = _SequenceSimulation._oriented_inputs
-    swap_policy = "pressure_oriented"
     admission_policy = "reserved"
 
     def __init__(self, graph, slots, rng, counters, policy, cutoff, success):
@@ -148,6 +147,7 @@ class _Pressure:
         self.rng = rng
         self.counters = counters
         self.policy = policy
+        self.swap_policy = "balancing" if policy == "balancing" else "pressure_oriented"
         self.cutoff = cutoff
         self.success = success
         self.segments = {}
@@ -166,7 +166,7 @@ class _Pressure:
     def generate(self, pair, success, now):
         victims = []
         if self.inventory.admission_reason(pair):
-            if self.policy == "pressure_oriented":
+            if self.policy not in {"pressure_pre_drop", "pressure_post_drop"}:
                 return
             victims = self.inventory.blocking_victims(pair)
             if not victims:
@@ -187,6 +187,11 @@ class _Pressure:
     def _swap(self, pivot, pair, *, pressure_relaxed=False, input_ids=None):
         self.counters["swaps"] += 1
         if self.rng.random() >= self.success:
+            if input_ids is None:
+                # Unguarded balancing uses the same earliest-deadline inputs
+                # that Inventory.swap would remove on a successful trial.
+                input_ids = [self.inventory.oldest(self.inventory.pair(pivot, end), 1)[0]
+                             for end in pair]
             for identifier in input_ids:
                 self.remove(identifier, self.now, "failed_swap")
             return
@@ -219,7 +224,7 @@ class SlottedProtocol:
 
     def __init__(self, edges, slots, *, policy, seed, cutoff, max_length,
                  swap_success=1.0, swap_attempt=1.0):
-        if policy not in {"srs", "pressure_oriented", "pressure_pre_drop", "pressure_post_drop"}:
+        if policy not in {"srs", "balancing", "pressure_oriented", "pressure_pre_drop", "pressure_post_drop"}:
             raise ValueError("unknown slotted protocol")
         if not 0 <= swap_success <= 1 or not 0 <= swap_attempt <= 1:
             raise ValueError("swap probabilities must be in [0, 1]")

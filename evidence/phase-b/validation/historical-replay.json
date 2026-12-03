@@ -1,0 +1,2740 @@
+{
+  "status": "passed",
+  "baseline_replays": 150,
+  "hybrid_replays": 80,
+  "slots": 92000,
+  "runs": [
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6271-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "0e3464e5186fa2bb9a98d50e32424c7066edf3c56ad102c882d647839c02e652",
+      "slots": 400,
+      "completions": 142,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6271-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "be8bea62218c52751bd8e32dfb6589aaf738afb9b50a076b5a88b49bf9f0ad30",
+      "slots": 400,
+      "completions": 187,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6271-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "28a8287af7383c3b72a696aa678e40afa063b293f8c7dab5b3e9f87aa5748b23",
+      "slots": 400,
+      "completions": 186,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6272-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "7a2c67ac3437c295707762f51be5a4972324659422cb272dcc867e0736bc690c",
+      "slots": 400,
+      "completions": 151,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6272-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "daf4b5f49f6ea629dfc904b78139a2663a0cb7847abfd00c21ba744fc47c3115",
+      "slots": 400,
+      "completions": 191,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6272-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "0bb93ea7785c2aad5a06843fcf0e0df5a651f9081dff26d5a676000a16a65509",
+      "slots": 400,
+      "completions": 191,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6273-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "d0cfe487c4021276289c2f1b62dd993768d065a54ae71134343e754cbb6e2d79",
+      "slots": 400,
+      "completions": 158,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6273-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "abe788c15edb913e07807ca22803d7db7c691ffd3b711d0c514f88cff4121214",
+      "slots": 400,
+      "completions": 204,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6273-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "d00bcb9382bc29d0165b2915eb0a335993533e121d018a5a99fc6853bdda30d5",
+      "slots": 400,
+      "completions": 204,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6274-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "060732a9ab789866d0cae53429c7b631893805c88165f238dcb52390b1d8053a",
+      "slots": 400,
+      "completions": 134,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6274-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "6de8b780464325e79771881080595dbff1bfb7d8acf616eba50afc622caadf70",
+      "slots": 400,
+      "completions": 193,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6274-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "79cc2eb60589a52d0a4095af9bdafbb496ac59a95ae5b219d7911494a1960a6f",
+      "slots": 400,
+      "completions": 193,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6275-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "69fff5cd13fca74eda4e54d7c83a415e67de09f2ef39349219364cf90320a1a7",
+      "slots": 400,
+      "completions": 139,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6275-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "a017ee0d8e39eb038a700ea46beba46edc0d79900c54c364e557cfac6cc68e30",
+      "slots": 400,
+      "completions": 178,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6275-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "6b7e3803354b4cd4041fcf78e194bbaa63d97c9d46e7dd0ed1b1650624bfb336",
+      "slots": 400,
+      "completions": 178,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6276-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "1a63523878c161580b49d4cc2119e5360883a5bbe7b8cd945e43783bea2cbf42",
+      "slots": 400,
+      "completions": 149,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6276-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "283cc6616cf13fbb41cde4c2c5bcdde13be00b9bf4d6a9bd37fe8937a32eb011",
+      "slots": 400,
+      "completions": 209,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6276-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "fd28cfccc9f719d4a5c156f1e47990608e41d81326d3eb6fb8c15bf54b13dbd9",
+      "slots": 400,
+      "completions": 209,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6277-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "0c02bf4c7e8fed10fd0af8bdcc441d17897ae1703bccaf4f155055c1ae997d89",
+      "slots": 400,
+      "completions": 172,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6277-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "900ae7726ebbc30a4154d85aeb57fa96a576c5b1bcc855782e6f401af3c86a66",
+      "slots": 400,
+      "completions": 200,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6277-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "6f0240134c711b5e1508b181a00f9146caa4c6149cc498a5ac4597514d4fde9d",
+      "slots": 400,
+      "completions": 200,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6278-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "f0c991d5f7c29588a5994d546a73e680b170f2caf056f981de00f1f88b5518a8",
+      "slots": 400,
+      "completions": 154,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6278-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "0a986ee945f00c8df1f8598802777ecd4800a804ff8e17f274173c01d453c48c",
+      "slots": 400,
+      "completions": 196,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6278-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "133bb0c7d86073387b12650b5f36270492ba8b8afb3a0f943ff5fa61dee92528",
+      "slots": 400,
+      "completions": 196,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6279-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "79152140dc001706ad2eba16af42b2afdc912a9469387192be15b290f0028704",
+      "slots": 400,
+      "completions": 158,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6279-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "8898af9cb5117806bcb0a65daab84f045586fb8a693cd62dff0d1b6d7ad9237a",
+      "slots": 400,
+      "completions": 189,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6279-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "a61ad3988d01e6f5865ca728efccd5a97877c1ef33997a14bdb06810ffad7742",
+      "slots": 400,
+      "completions": 189,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6280-QCAST-Slot-FIFO.json.gz",
+      "archive_sha256": "498172e9092195ae9f33a4101f7b44bbe0933a12b1ea17f9536dca7c48508c6e",
+      "slots": 400,
+      "completions": 148,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6280-POQI-Persistent-pressure_relaxed.json.gz",
+      "archive_sha256": "064423acdb3ccdb9bc1778fe0a78b578cb08c2b46a8e2441c692fa6fcf39c9d8",
+      "slots": 400,
+      "completions": 189,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/pilot-main-01/runs/chain-m3-p0.5-6280-POQI-Cutoff10-pressure_relaxed.json.gz",
+      "archive_sha256": "6cf5dc9572136a2fe912438cf6bf39c992f34fd0bcdc38927bc1a6aaa58816e1",
+      "slots": 400,
+      "completions": 189,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7271-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "e4c79fdd811082ac53d41f778ef95aaa70945f8a0c5b4754324810dfb399f4b3",
+      "slots": 400,
+      "completions": 214,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7271-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "515ccd5e4777f46eccaec770ee262beffd9d707615b2d5a43273e7c5b4b411ba",
+      "slots": 400,
+      "completions": 7,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7271-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7b14b65ad477d75a5df5199f76bc39e9e60e22573645ec4085af4fef58af9f8a",
+      "slots": 400,
+      "completions": 134,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7271,
+      "cutoff": 10,
+      "measured_completions": 176,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 104
+      },
+      "measured_sources": {
+        "planned": 148,
+        "proactive": 28
+      },
+      "slots": 400,
+      "completions": 236,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7271,
+      "cutoff": null,
+      "measured_completions": 176,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 104
+      },
+      "measured_sources": {
+        "planned": 148,
+        "proactive": 28
+      },
+      "slots": 400,
+      "completions": 236,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7272-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "6cef478e585a3561a7d9f55ee1fa963a1db75d8f3c8f3e1dbfa4b9e59844369e",
+      "slots": 400,
+      "completions": 235,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7272-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "61ef0d96ae79cadd1daf3c868dc35e8ff18fabe0f5cea7098502b563f822d464",
+      "slots": 400,
+      "completions": 2,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7272-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "b06eadcfd14eda9c618ac501451c7511788dd862ab5253fdae7df91808ce15c7",
+      "slots": 400,
+      "completions": 108,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7272,
+      "cutoff": 10,
+      "measured_completions": 194,
+      "measured_per_pair": {
+        "0-1": 75,
+        "0-3": 119
+      },
+      "measured_sources": {
+        "planned": 159,
+        "proactive": 35
+      },
+      "slots": 400,
+      "completions": 251,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7272,
+      "cutoff": null,
+      "measured_completions": 194,
+      "measured_per_pair": {
+        "0-1": 75,
+        "0-3": 118,
+        "1-2": 1
+      },
+      "measured_sources": {
+        "planned": 159,
+        "proactive": 35
+      },
+      "slots": 400,
+      "completions": 252,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7273-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "08a7a0b4b6733cfd538eb2b63e540a42a8b12a1dc77d48a8935a85818d3cbcbf",
+      "slots": 400,
+      "completions": 236,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7273-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "41e2d7f123640d597dae6498caadfbf5f52c9f1314652180787756e486797893",
+      "slots": 400,
+      "completions": 2,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7273-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "e739003dea4b03899701513213e0b2f51b4ffb6ca65de8cfb71187f3bd707328",
+      "slots": 400,
+      "completions": 113,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7273,
+      "cutoff": 10,
+      "measured_completions": 199,
+      "measured_per_pair": {
+        "0-1": 83,
+        "0-3": 116
+      },
+      "measured_sources": {
+        "planned": 166,
+        "proactive": 33
+      },
+      "slots": 400,
+      "completions": 255,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7273,
+      "cutoff": null,
+      "measured_completions": 199,
+      "measured_per_pair": {
+        "0-1": 83,
+        "0-3": 116
+      },
+      "measured_sources": {
+        "planned": 166,
+        "proactive": 33
+      },
+      "slots": 400,
+      "completions": 257,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7274-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "78c5139bc07d295f4baacf60e34b4d2e240359eea3ea62d7e1ff65f8b487cce6",
+      "slots": 400,
+      "completions": 228,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7274-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "35fc52a27f7c8a99c4ea63f96d9eb9f7e8b6ff39be1e850fa7dba750a48f2d43",
+      "slots": 400,
+      "completions": 0,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7274-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "f7c9d36a5c0df5fee832596f15b4908d2c788c18f3087fb17552f07a73384d00",
+      "slots": 400,
+      "completions": 109,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7274,
+      "cutoff": 10,
+      "measured_completions": 187,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 113,
+        "1-2": 1
+      },
+      "measured_sources": {
+        "planned": 164,
+        "proactive": 23
+      },
+      "slots": 400,
+      "completions": 240,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7274,
+      "cutoff": null,
+      "measured_completions": 0,
+      "measured_per_pair": {},
+      "measured_sources": {},
+      "slots": 400,
+      "completions": 0,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7275-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "34cdd356ec2e63387f23f9abd30efe1556aff72372fe3c07e4c8863326bdd549",
+      "slots": 400,
+      "completions": 237,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7275-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "2bf36e752c122fcf82506cac9d0c0126b8292468536a481469a5c3ac114db3b3",
+      "slots": 400,
+      "completions": 2,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7275-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "05f75e31edefbfbc7b16e9f431db2ae554069eee4d8141b02b08fd9351c8219e",
+      "slots": 400,
+      "completions": 132,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7275,
+      "cutoff": 10,
+      "measured_completions": 185,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 112
+      },
+      "measured_sources": {
+        "planned": 162,
+        "proactive": 23
+      },
+      "slots": 400,
+      "completions": 253,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7275,
+      "cutoff": null,
+      "measured_completions": 185,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 112
+      },
+      "measured_sources": {
+        "planned": 162,
+        "proactive": 23
+      },
+      "slots": 400,
+      "completions": 254,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7276-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "e5abe2b9245c8c15111afa6b037f66f3e218d2b128ae5cfe430be036341047ae",
+      "slots": 400,
+      "completions": 207,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7276-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "68b9f6413cf574b58b672f1e387faefaea6ac2b691a37c646256dcba1a07832a",
+      "slots": 400,
+      "completions": 0,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7276-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "fbd24a3c48e2cab9032aa3ef84f9d1314980463e810ad4922c47133d0ef6e5aa",
+      "slots": 400,
+      "completions": 108,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7276,
+      "cutoff": 10,
+      "measured_completions": 165,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 110
+      },
+      "measured_sources": {
+        "planned": 143,
+        "proactive": 22
+      },
+      "slots": 400,
+      "completions": 218,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7276,
+      "cutoff": null,
+      "measured_completions": 130,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 75
+      },
+      "measured_sources": {
+        "planned": 130
+      },
+      "slots": 400,
+      "completions": 167,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7277-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "322af1a45b582598442057cb841f40ead01128a19b8d1a5ce9f5c4dd96168b6f",
+      "slots": 400,
+      "completions": 241,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7277-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "e3bf41e50bdc9721cfa8b5579c436fbb917fed2bcfb40fa355d8179d571823fa",
+      "slots": 400,
+      "completions": 0,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7277-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "07d9702295543af957aeb50454d057adec8d8ad4c9ed9214fd1332c543fb4e59",
+      "slots": 400,
+      "completions": 107,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7277,
+      "cutoff": 10,
+      "measured_completions": 204,
+      "measured_per_pair": {
+        "0-1": 81,
+        "0-3": 123
+      },
+      "measured_sources": {
+        "planned": 177,
+        "proactive": 27
+      },
+      "slots": 400,
+      "completions": 254,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7277,
+      "cutoff": null,
+      "measured_completions": 153,
+      "measured_per_pair": {
+        "0-1": 81,
+        "0-3": 72
+      },
+      "measured_sources": {
+        "planned": 153
+      },
+      "slots": 400,
+      "completions": 199,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7278-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "b392aa7644141fcc361338f5cef29b70bd2542d8a89b730ffdcdcaada3e7a2b5",
+      "slots": 400,
+      "completions": 250,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7278-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "531de7fe8206011199ea56fb28216aefe397665e2145f4b1203839b83cc58210",
+      "slots": 400,
+      "completions": 1,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7278-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7ed6b72eadf1a51e9c8cd0b3bd9db56fa340c5c973907bcd9b518211b4db47da",
+      "slots": 400,
+      "completions": 118,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7278,
+      "cutoff": 10,
+      "measured_completions": 209,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 132
+      },
+      "measured_sources": {
+        "planned": 181,
+        "proactive": 28
+      },
+      "slots": 400,
+      "completions": 262,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7278,
+      "cutoff": null,
+      "measured_completions": 209,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 132
+      },
+      "measured_sources": {
+        "planned": 181,
+        "proactive": 28
+      },
+      "slots": 400,
+      "completions": 261,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7279-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "fb06ece281a3fea95d99787236abf03ae0bdc998256e9ce384948cf3ed476c0c",
+      "slots": 400,
+      "completions": 212,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7279-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "2415beb56c6a5fefe745b405dec6446cb6862ca8830f7448c9b1c3750004c590",
+      "slots": 400,
+      "completions": 6,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7279-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "bca72a18cdd858cc473a261a7afcf4513583c1748f0c9ffbf10414fa3ad813d7",
+      "slots": 400,
+      "completions": 131,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7279,
+      "cutoff": 10,
+      "measured_completions": 165,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 101
+      },
+      "measured_sources": {
+        "planned": 139,
+        "proactive": 26
+      },
+      "slots": 400,
+      "completions": 225,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7279,
+      "cutoff": null,
+      "measured_completions": 165,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 101
+      },
+      "measured_sources": {
+        "planned": 138,
+        "proactive": 27
+      },
+      "slots": 400,
+      "completions": 224,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7280-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "3f0427f8f0b6ab4686e74dbd84fad3808270e942968d44715b94422bb15af920",
+      "slots": 400,
+      "completions": 230,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7280-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "5fe8df596969837b233d23a4572887856866a56f312b17463513dc53b744fa86",
+      "slots": 400,
+      "completions": 1,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p0.5-7280-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "0c99699cedf2ba5c72db4829e4289efc4aa28565b07cafb4e80c5723a310f46f",
+      "slots": 400,
+      "completions": 140,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7280,
+      "cutoff": 10,
+      "measured_completions": 190,
+      "measured_per_pair": {
+        "0-1": 65,
+        "0-3": 125
+      },
+      "measured_sources": {
+        "planned": 167,
+        "proactive": 23
+      },
+      "slots": 400,
+      "completions": 246,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 0.5,
+      "seed": 7280,
+      "cutoff": null,
+      "measured_completions": 0,
+      "measured_per_pair": {},
+      "measured_sources": {},
+      "slots": 400,
+      "completions": 12,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7271-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "f93da9f05104fa1ea0cab1dbb8e324ae856490e299a859565152eb937110a748",
+      "slots": 400,
+      "completions": 391,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7271-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "4174c98e8425e5af066dc889ec754e26455c2f41f953e4af8ee3ef2d800f35b7",
+      "slots": 400,
+      "completions": 74,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7271-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "1f626be6a28257a518ce0b9255e2c05b46db2a64004f290f8d9811ae4a4cd730",
+      "slots": 400,
+      "completions": 98,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7271,
+      "cutoff": 10,
+      "measured_completions": 303,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 170,
+        "1-2": 61
+      },
+      "measured_sources": {
+        "planned": 236,
+        "proactive": 27,
+        "cache": 40
+      },
+      "slots": 400,
+      "completions": 387,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7271,
+      "cutoff": null,
+      "measured_completions": 303,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 170,
+        "1-2": 61
+      },
+      "measured_sources": {
+        "cache": 44,
+        "planned": 228,
+        "proactive": 31
+      },
+      "slots": 400,
+      "completions": 387,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7272-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "c1b381b5cd4cd9493ffae00bd70309215b909e22e1e33eab4dab70e898558be6",
+      "slots": 400,
+      "completions": 334,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7272-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "714f630627e087659deae2b5f8ca6884ddc1bf20b9fcadfca86776f94d7cda1d",
+      "slots": 400,
+      "completions": 48,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7272-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "997ff36a9e6dcab4cbe783e1de9c1b371a983b5399eb32a0aa14f0f9d9631395",
+      "slots": 400,
+      "completions": 130,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7272,
+      "cutoff": 10,
+      "measured_completions": 256,
+      "measured_per_pair": {
+        "0-1": 74,
+        "0-3": 144,
+        "1-2": 38
+      },
+      "measured_sources": {
+        "planned": 209,
+        "cache": 30,
+        "proactive": 17
+      },
+      "slots": 400,
+      "completions": 334,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7272,
+      "cutoff": null,
+      "measured_completions": 283,
+      "measured_per_pair": {
+        "0-1": 82,
+        "0-3": 163,
+        "1-2": 38
+      },
+      "measured_sources": {
+        "planned": 226,
+        "proactive": 33,
+        "cache": 24
+      },
+      "slots": 400,
+      "completions": 335,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7273-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "a6391d1985f8b3fb1b20ad3993c245f69c32dd4880ede572230a5df1a6e348b4",
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7273-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7e9b3d99d93cdcbda728af8bf85867ec3ab2783334bf8a120da04de430800399",
+      "slots": 400,
+      "completions": 57,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7273-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "f9142d1345687d02d02e357757a7c875602c61cd836e315ee415dce906648ee7",
+      "slots": 400,
+      "completions": 81,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7273,
+      "cutoff": 10,
+      "measured_completions": 278,
+      "measured_per_pair": {
+        "0-1": 82,
+        "0-3": 152,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 220,
+        "cache": 32,
+        "proactive": 26
+      },
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7273,
+      "cutoff": null,
+      "measured_completions": 269,
+      "measured_per_pair": {
+        "0-1": 78,
+        "0-3": 145,
+        "1-2": 46
+      },
+      "measured_sources": {
+        "planned": 215,
+        "proactive": 21,
+        "cache": 33
+      },
+      "slots": 400,
+      "completions": 348,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7274-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "01d42b5a2a0404c2ef01de4ab0dd478ad6d08189333b6b50c38bca8dfb4f1f91",
+      "slots": 400,
+      "completions": 390,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7274-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7be20960d6a7ab31468c44a51eb4057bb4c87d057fe69e136463192c8e4df3fe",
+      "slots": 400,
+      "completions": 64,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7274-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7e6354fecfeeeebdf3b3a56f555f830eaea6566a307d86abb27587270934f371",
+      "slots": 400,
+      "completions": 106,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7274,
+      "cutoff": 10,
+      "measured_completions": 281,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 164,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 228,
+        "proactive": 30,
+        "cache": 23
+      },
+      "slots": 400,
+      "completions": 387,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7274,
+      "cutoff": null,
+      "measured_completions": 272,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 156,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "cache": 27,
+        "planned": 212,
+        "proactive": 33
+      },
+      "slots": 400,
+      "completions": 376,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7275-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "aadd14d7295ca532bbb075f7f417c42c13253ede4a0f364b811db856946eb2d9",
+      "slots": 400,
+      "completions": 372,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7275-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "880a4341e653b93d8828114e46dc8a6a140084da72b77c9d5007cc2b88527256",
+      "slots": 400,
+      "completions": 66,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7275-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "8b050f9924da0bca3e51be13d0679c2dcb504121174dffd9f7364500aa89d12b",
+      "slots": 400,
+      "completions": 88,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7275,
+      "cutoff": 10,
+      "measured_completions": 272,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 148,
+        "1-2": 51
+      },
+      "measured_sources": {
+        "planned": 206,
+        "cache": 44,
+        "proactive": 22
+      },
+      "slots": 400,
+      "completions": 370,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7275,
+      "cutoff": null,
+      "measured_completions": 267,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 144,
+        "1-2": 51
+      },
+      "measured_sources": {
+        "cache": 38,
+        "planned": 200,
+        "proactive": 29
+      },
+      "slots": 400,
+      "completions": 365,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7276-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "cebd234d5b17951de5cc65de9dc097106f3c61f033a9dba7023c5400cbb104fe",
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7276-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "8d44aac143601c1745a1e9923ddb8f8dea35fe712ce0b3ada3b426db7bfa02a0",
+      "slots": 400,
+      "completions": 52,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7276-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "242fdf29d0689b51e7e881bde5c72a8bcdd36b252ec42c1cd96fe7a32cb8f73a",
+      "slots": 400,
+      "completions": 92,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7276,
+      "cutoff": 10,
+      "measured_completions": 237,
+      "measured_per_pair": {
+        "0-1": 54,
+        "0-3": 146,
+        "1-2": 37
+      },
+      "measured_sources": {
+        "planned": 197,
+        "proactive": 21,
+        "cache": 19
+      },
+      "slots": 400,
+      "completions": 342,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7276,
+      "cutoff": null,
+      "measured_completions": 244,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 150,
+        "1-2": 39
+      },
+      "measured_sources": {
+        "planned": 194,
+        "cache": 25,
+        "proactive": 25
+      },
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7277-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "c450283df7937ef6fde4a7185180a73c7ef8753355d00e18029802238163c6a3",
+      "slots": 400,
+      "completions": 374,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7277-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "38908a0d12032c282ecf4f481e843bffb2a0be8b6772baf6a4e917949f8024a5",
+      "slots": 400,
+      "completions": 62,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7277-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "9aa51057896a7c64cebac031e1bb50a3a5703a01d71c70888e5e686a06065d8c",
+      "slots": 400,
+      "completions": 88,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7277,
+      "cutoff": 10,
+      "measured_completions": 291,
+      "measured_per_pair": {
+        "0-1": 80,
+        "0-3": 164,
+        "1-2": 47
+      },
+      "measured_sources": {
+        "proactive": 29,
+        "planned": 234,
+        "cache": 28
+      },
+      "slots": 400,
+      "completions": 374,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7277,
+      "cutoff": null,
+      "measured_completions": 290,
+      "measured_per_pair": {
+        "0-1": 80,
+        "0-3": 165,
+        "1-2": 45
+      },
+      "measured_sources": {
+        "planned": 234,
+        "cache": 18,
+        "proactive": 38
+      },
+      "slots": 400,
+      "completions": 374,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7278-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "da13f576293e887c6db8e2f72e4057fda932710022c64aac0de70988bdea2914",
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7278-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "9d2581999e5395d1da7b639996ee9d6d7448eae7a252ecb50611a109a7069ad7",
+      "slots": 400,
+      "completions": 46,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7278-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "e02ae8e342c6c04ff34908ab7a4b5052139d0f2b59e2f2ef544e07c532b7b84f",
+      "slots": 400,
+      "completions": 95,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7278,
+      "cutoff": 10,
+      "measured_completions": 275,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 166,
+        "1-2": 32
+      },
+      "measured_sources": {
+        "planned": 228,
+        "proactive": 27,
+        "cache": 20
+      },
+      "slots": 400,
+      "completions": 365,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7278,
+      "cutoff": null,
+      "measured_completions": 277,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 168,
+        "1-2": 32
+      },
+      "measured_sources": {
+        "cache": 27,
+        "planned": 214,
+        "proactive": 36
+      },
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7279-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "041f9adeca7ecf4c2467816944e03061f7cdd2afa1aba164ee88ac9c07067e87",
+      "slots": 400,
+      "completions": 343,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7279-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "4ae908d2d60152fc51b0945f21c25292b293e5d970a932055ac8d01cb01361b5",
+      "slots": 400,
+      "completions": 53,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7279-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7727d41390d8ec121ef5710cb4b909fae20a3679980ff7891f715a3c59d57bae",
+      "slots": 400,
+      "completions": 87,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7279,
+      "cutoff": 10,
+      "measured_completions": 251,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 143,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 193,
+        "cache": 32,
+        "proactive": 26
+      },
+      "slots": 400,
+      "completions": 343,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7279,
+      "cutoff": null,
+      "measured_completions": 248,
+      "measured_per_pair": {
+        "0-1": 59,
+        "0-3": 142,
+        "1-2": 47
+      },
+      "measured_sources": {
+        "planned": 188,
+        "proactive": 28,
+        "cache": 32
+      },
+      "slots": 400,
+      "completions": 325,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7280-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "6ca011e2d45c3ce9b9660270be07eb2a3368b5e829eb880656ce03eea93f4e2b",
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7280-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "896db80f5154af3dadd2d3a763762393751300122b805ca920cd78eb2b42907a",
+      "slots": 400,
+      "completions": 62,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m2-p1.0-7280-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "f876bd46a81ba854ae4e560b2418c35cf3f4327b65e7c230fa9845330f80c1db",
+      "slots": 400,
+      "completions": 97,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7280,
+      "cutoff": 10,
+      "measured_completions": 260,
+      "measured_per_pair": {
+        "0-1": 65,
+        "0-3": 149,
+        "1-2": 46
+      },
+      "measured_sources": {
+        "proactive": 29,
+        "planned": 203,
+        "cache": 28
+      },
+      "slots": 400,
+      "completions": 360,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 2,
+      "p": 1.0,
+      "seed": 7280,
+      "cutoff": null,
+      "measured_completions": 255,
+      "measured_per_pair": {
+        "0-1": 63,
+        "0-3": 147,
+        "1-2": 45
+      },
+      "measured_sources": {
+        "cache": 23,
+        "planned": 202,
+        "proactive": 30
+      },
+      "slots": 400,
+      "completions": 356,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7271-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "121b397697eccaf4d19f805e0d9c63043e86092bd0e136b08e9911f9f0532a3f",
+      "slots": 400,
+      "completions": 392,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7271-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "b0ea6bfab2724a83105bc602101bde64930609e2351668ca26551295f5944f57",
+      "slots": 400,
+      "completions": 232,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7271-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "48d1f6a419f1ecf55db6f911478b736438a7e977e1d433c31ac0eaa99c2a7c77",
+      "slots": 400,
+      "completions": 229,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7271,
+      "cutoff": 10,
+      "measured_completions": 303,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 172,
+        "1-2": 59
+      },
+      "measured_sources": {
+        "planned": 286,
+        "cache": 11,
+        "proactive": 6
+      },
+      "slots": 400,
+      "completions": 389,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7271,
+      "cutoff": null,
+      "measured_completions": 224,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 111,
+        "1-2": 41
+      },
+      "measured_sources": {
+        "planned": 223,
+        "cache": 1
+      },
+      "slots": 400,
+      "completions": 309,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7272-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "48c8ce17e108f78f4579c827533d53f37b0fa23287a646dc3c3f700772487339",
+      "slots": 400,
+      "completions": 334,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7272-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "29bda33d9f886e7eafb4fa9090eb04341aa4db6782783b3466ea3e66ebfaba8a",
+      "slots": 400,
+      "completions": 232,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7272-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "92c6141c6f9cd3e1e9f788e227ffde154f8298a840aeaf199e8ab3cc9a01ed11",
+      "slots": 400,
+      "completions": 234,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7272,
+      "cutoff": 10,
+      "measured_completions": 249,
+      "measured_per_pair": {
+        "0-1": 74,
+        "0-3": 143,
+        "1-2": 32
+      },
+      "measured_sources": {
+        "cache": 22,
+        "planned": 222,
+        "proactive": 5
+      },
+      "slots": 400,
+      "completions": 329,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7272,
+      "cutoff": null,
+      "measured_completions": 230,
+      "measured_per_pair": {
+        "0-1": 74,
+        "0-3": 128,
+        "1-2": 28
+      },
+      "measured_sources": {
+        "cache": 16,
+        "planned": 213,
+        "proactive": 1
+      },
+      "slots": 400,
+      "completions": 310,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7273-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "9647a7a6d342cb35bf743d116b08bcb4799317dd6c22ab4ec13e014a95620c07",
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7273-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7eb5318a1913ab263e5e08f8f2268c2d92abd8177f961dab471fd79f60d4424b",
+      "slots": 400,
+      "completions": 245,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7273-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "d05b3764d8080d3899e864725bae5812bb5fc2a0759c8418072684703548b809",
+      "slots": 400,
+      "completions": 243,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7273,
+      "cutoff": 10,
+      "measured_completions": 281,
+      "measured_per_pair": {
+        "0-1": 83,
+        "0-3": 154,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 254,
+        "cache": 23,
+        "proactive": 4
+      },
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7273,
+      "cutoff": null,
+      "measured_completions": 243,
+      "measured_per_pair": {
+        "0-1": 83,
+        "0-3": 154,
+        "1-2": 6
+      },
+      "measured_sources": {
+        "planned": 243
+      },
+      "slots": 400,
+      "completions": 320,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7274-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "8ccbd136c5f0829e39ab441b55b24ded8deda20a0369f106e059c00992e481b0",
+      "slots": 400,
+      "completions": 389,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7274-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "6d258ceadfb7642627aa4e3511fb83f8fedee954e0e4334ab1db3b85080118eb",
+      "slots": 400,
+      "completions": 246,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7274-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "481534ed773997076aef26074daee2edcea13574480b863674b8fb35afef6621",
+      "slots": 400,
+      "completions": 246,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7274,
+      "cutoff": 10,
+      "measured_completions": 283,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 162,
+        "1-2": 48
+      },
+      "measured_sources": {
+        "planned": 268,
+        "cache": 12,
+        "proactive": 3
+      },
+      "slots": 400,
+      "completions": 388,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7274,
+      "cutoff": null,
+      "measured_completions": 239,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 136,
+        "1-2": 30
+      },
+      "measured_sources": {
+        "planned": 239
+      },
+      "slots": 400,
+      "completions": 335,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7275-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "f6963fcaf87ba5634e89231487889f344ea856c66a3efbfaf6472239857173ad",
+      "slots": 400,
+      "completions": 372,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7275-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "bfd2fc15e9f68c603708366821864f0e85fbed940afccacb7da0086d9a1adf6e",
+      "slots": 400,
+      "completions": 236,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7275-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7c3e40523dca9546bfd19bf6c590fd43eab437773d0ef8c93f16be1c550e9729",
+      "slots": 400,
+      "completions": 236,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7275,
+      "cutoff": 10,
+      "measured_completions": 266,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 147,
+        "1-2": 47
+      },
+      "measured_sources": {
+        "planned": 248,
+        "cache": 16,
+        "proactive": 2
+      },
+      "slots": 400,
+      "completions": 368,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7275,
+      "cutoff": null,
+      "measured_completions": 233,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 119,
+        "1-2": 41
+      },
+      "measured_sources": {
+        "planned": 217,
+        "cache": 15,
+        "proactive": 1
+      },
+      "slots": 400,
+      "completions": 332,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7276-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "ca3c0f74aa584b0c8085e8283fde0e68c49e31ad32f11a9a209e9dac8b862760",
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7276-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "4fed1c2121dcc013d543f77c10f4f46bd63c1c41634477e8dbbda665ac9f2cf2",
+      "slots": 400,
+      "completions": 217,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7276-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "4c360ac98d1f378b2f6688b6bf36abf0a50fb7e6a9fe1612fbad67162cb8089e",
+      "slots": 400,
+      "completions": 217,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7276,
+      "cutoff": 10,
+      "measured_completions": 244,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 150,
+        "1-2": 39
+      },
+      "measured_sources": {
+        "planned": 221,
+        "cache": 18,
+        "proactive": 5
+      },
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7276,
+      "cutoff": null,
+      "measured_completions": 211,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 146,
+        "1-2": 10
+      },
+      "measured_sources": {
+        "planned": 210,
+        "cache": 1
+      },
+      "slots": 400,
+      "completions": 300,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7277-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "37ed06c102b2b41eb2c8d04fdc0c0510a29e87bbe04376d9c0a25e84273f3af8",
+      "slots": 400,
+      "completions": 372,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7277-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "92ebef4850bc71994040011e3cdd917639219f356d021fa78711309113dbf307",
+      "slots": 400,
+      "completions": 252,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7277-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "706f42172a02d23c7815af494f61bd72204724079b32d0bcef211ffa48e4953c",
+      "slots": 400,
+      "completions": 252,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7277,
+      "cutoff": 10,
+      "measured_completions": 288,
+      "measured_per_pair": {
+        "0-1": 81,
+        "0-3": 160,
+        "1-2": 47
+      },
+      "measured_sources": {
+        "planned": 271,
+        "cache": 14,
+        "proactive": 3
+      },
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7277,
+      "cutoff": null,
+      "measured_completions": 279,
+      "measured_per_pair": {
+        "0-1": 81,
+        "0-3": 159,
+        "1-2": 39
+      },
+      "measured_sources": {
+        "planned": 260,
+        "cache": 17,
+        "proactive": 2
+      },
+      "slots": 400,
+      "completions": 355,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7278-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "5bd717fd56b464e34cb8918ab0a749fa9de66478e988a30ad83f6eb830fdf9b8",
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7278-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "444891dc436302153b7515a422bbdf829bd8ad26a702a2b763daec1dd678af12",
+      "slots": 400,
+      "completions": 234,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7278-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "e719b5b6a5c3a3680336681c620c8479133bf74722e6915593854dc335b6f999",
+      "slots": 400,
+      "completions": 233,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7278,
+      "cutoff": 10,
+      "measured_completions": 274,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 166,
+        "1-2": 31
+      },
+      "measured_sources": {
+        "planned": 253,
+        "cache": 19,
+        "proactive": 2
+      },
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 0
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7278,
+      "cutoff": null,
+      "measured_completions": 293,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 171,
+        "1-2": 45
+      },
+      "measured_sources": {
+        "planned": 278,
+        "cache": 10,
+        "proactive": 5
+      },
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7279-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "1a8579c2c0972932453a54d38bfec19429031b4adea34cd05d047f6277ad135c",
+      "slots": 400,
+      "completions": 343,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7279-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "53299551cca4b8d7093da7c80b8aa116022deac4dc1108dba1803ae1c076f540",
+      "slots": 400,
+      "completions": 228,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7279-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "561ec661a29fcd7ea855a6b099ab44d03d91faf8ef5b3a0ce8244c181f17b85e",
+      "slots": 400,
+      "completions": 232,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7279,
+      "cutoff": 10,
+      "measured_completions": 248,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 139,
+        "1-2": 45
+      },
+      "measured_sources": {
+        "planned": 230,
+        "cache": 15,
+        "proactive": 3
+      },
+      "slots": 400,
+      "completions": 342,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7279,
+      "cutoff": null,
+      "measured_completions": 234,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 131,
+        "1-2": 39
+      },
+      "measured_sources": {
+        "planned": 230,
+        "cache": 4
+      },
+      "slots": 400,
+      "completions": 327,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7280-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "dd23505a277e20372f0a240c2528c2b12962c9b4d8de901350eb5197a8abbc08",
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7280-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "51d7b84f852e46ea7b9543bd96b3488aeaf0b1d0682690d0e09b0041d0e4d6a8",
+      "slots": 400,
+      "completions": 233,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p0.5-7280-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7ffba9af507178a519077dcc59974dd22c8d9f0c7d8e5558c20bdc544a832150",
+      "slots": 400,
+      "completions": 233,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7280,
+      "cutoff": 10,
+      "measured_completions": 272,
+      "measured_per_pair": {
+        "0-1": 65,
+        "0-3": 154,
+        "1-2": 53
+      },
+      "measured_sources": {
+        "planned": 240,
+        "cache": 28,
+        "proactive": 4
+      },
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 0.5,
+      "seed": 7280,
+      "cutoff": null,
+      "measured_completions": 228,
+      "measured_per_pair": {
+        "0-1": 65,
+        "0-3": 135,
+        "1-2": 28
+      },
+      "measured_sources": {
+        "planned": 228
+      },
+      "slots": 400,
+      "completions": 317,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7271-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "749c8755f76f5e7676b3fd3f5c819be89f2c3cacecb0c2219d2fb3574b69fe67",
+      "slots": 400,
+      "completions": 391,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7271-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "aaa1f331a2a2cad7339a2077d919639b0a3c5366e67b5de81544f3442631ef02",
+      "slots": 400,
+      "completions": 373,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7271-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "2ec4174967766769bba6d5c8a44a5915c708d0f31850fffd6a5eb896f1dc2834",
+      "slots": 400,
+      "completions": 373,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7271,
+      "cutoff": 10,
+      "measured_completions": 306,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 173,
+        "1-2": 61
+      },
+      "measured_sources": {
+        "planned": 251,
+        "cache": 55
+      },
+      "slots": 400,
+      "completions": 393,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7271,
+      "cutoff": null,
+      "measured_completions": 306,
+      "measured_per_pair": {
+        "0-1": 72,
+        "0-3": 173,
+        "1-2": 61
+      },
+      "measured_sources": {
+        "cache": 68,
+        "planned": 237,
+        "proactive": 1
+      },
+      "slots": 400,
+      "completions": 393,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7272-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "386a83f7a238f2693b74e398468d7424309394fcadaa50713695e88b1e030252",
+      "slots": 400,
+      "completions": 334,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7272-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "d02a6528846a27887c4ca0e9ee5fec2285bfa00bc5ae327f07de899f6e233854",
+      "slots": 400,
+      "completions": 333,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7272-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "6315f1027e91d97e32f876b2b2ba53019ced0cf21dbff12e1add1c89a585e81c",
+      "slots": 400,
+      "completions": 333,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7272,
+      "cutoff": 10,
+      "measured_completions": 254,
+      "measured_per_pair": {
+        "0-1": 74,
+        "0-3": 144,
+        "1-2": 36
+      },
+      "measured_sources": {
+        "planned": 186,
+        "cache": 68
+      },
+      "slots": 400,
+      "completions": 334,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7272,
+      "cutoff": null,
+      "measured_completions": 254,
+      "measured_per_pair": {
+        "0-1": 74,
+        "0-3": 144,
+        "1-2": 36
+      },
+      "measured_sources": {
+        "planned": 192,
+        "cache": 62
+      },
+      "slots": 400,
+      "completions": 334,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7273-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "f5c2b5abab631e0828bb535117729c55b9acee8a18f2d4e4f63361549bd52183",
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7273-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "cc4a50347970b41f92171061d0b957b7ba28ac7fe6d66fb8b76d8343e01b1840",
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7273-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "0f87a1bdc259b9bf65a0417bd41c078a1805462862e5e6f8aeb0bbba59bd8b12",
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7273,
+      "cutoff": 10,
+      "measured_completions": 278,
+      "measured_per_pair": {
+        "0-1": 82,
+        "0-3": 152,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 216,
+        "cache": 61,
+        "proactive": 1
+      },
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7273,
+      "cutoff": null,
+      "measured_completions": 277,
+      "measured_per_pair": {
+        "0-1": 82,
+        "0-3": 152,
+        "1-2": 43
+      },
+      "measured_sources": {
+        "planned": 216,
+        "cache": 60,
+        "proactive": 1
+      },
+      "slots": 400,
+      "completions": 361,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7274-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "03a9b35516334b6ecdb6e06ad1079d9a0c39cca6bb2006c28b40afb9cc629185",
+      "slots": 400,
+      "completions": 390,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7274-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "83ca3389e8e1ea442437cb8ab3cc49e02795ff405a75a8c6214b7a98d14393cf",
+      "slots": 400,
+      "completions": 385,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7274-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "ffcd31fce4b0f1fec4372d9e089b1668b1498e8d7dfedb28eb9a6861561bae9a",
+      "slots": 400,
+      "completions": 385,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7274,
+      "cutoff": 10,
+      "measured_completions": 281,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 164,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 228,
+        "cache": 53
+      },
+      "slots": 400,
+      "completions": 390,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7274,
+      "cutoff": null,
+      "measured_completions": 281,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 164,
+        "1-2": 44
+      },
+      "measured_sources": {
+        "planned": 221,
+        "cache": 60
+      },
+      "slots": 400,
+      "completions": 390,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7275-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "d25352a8afb43b709a2b8623a1f5bf7192e7e1db6a508a78f6bbe28c113fb479",
+      "slots": 400,
+      "completions": 372,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7275-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "7cc5f642a8eee5a6bb90ab7ddef5a5e7a728690dccb37d319625019505bcd3cd",
+      "slots": 400,
+      "completions": 370,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7275-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "1c0ebfefefbe9adc32d519966b591f03e45e33fa4718c5bcb8b1cf47879b7bdd",
+      "slots": 400,
+      "completions": 370,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7275,
+      "cutoff": 10,
+      "measured_completions": 271,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 147,
+        "1-2": 51
+      },
+      "measured_sources": {
+        "planned": 203,
+        "cache": 68
+      },
+      "slots": 400,
+      "completions": 372,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7275,
+      "cutoff": null,
+      "measured_completions": 271,
+      "measured_per_pair": {
+        "0-1": 73,
+        "0-3": 147,
+        "1-2": 51
+      },
+      "measured_sources": {
+        "planned": 203,
+        "cache": 68
+      },
+      "slots": 400,
+      "completions": 372,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7276-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "af82068f14cebafe4916cbf94caa6a79ef4da977fa9ee22462eca7a6724a706f",
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7276-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "e76918a8bd00bcd8b0d67846c1d0fc22703c8158803bbcd784c5b35efbeceb7b",
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7276-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "3519f7948e1506417cea80370f5083d4178e2e5bc9b81cdc7673eadd2dcccd10",
+      "slots": 400,
+      "completions": 346,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7276,
+      "cutoff": 10,
+      "measured_completions": 242,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 150,
+        "1-2": 37
+      },
+      "measured_sources": {
+        "planned": 189,
+        "cache": 53
+      },
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7276,
+      "cutoff": null,
+      "measured_completions": 242,
+      "measured_per_pair": {
+        "0-1": 55,
+        "0-3": 150,
+        "1-2": 37
+      },
+      "measured_sources": {
+        "planned": 189,
+        "cache": 53
+      },
+      "slots": 400,
+      "completions": 347,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7277-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "c475d8d83b06327d7ca0e8986d7297bc664690fd5a6e23f7aa0b2dc6b1385ab6",
+      "slots": 400,
+      "completions": 374,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7277-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "c7af61c50b9a2b8f1bd18c52fe02caa4179b41466e5b46f5eaf681e356833d2c",
+      "slots": 400,
+      "completions": 368,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7277-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "fcc993a52307574eb2465d5e1ca74aed1c6290bd938a44ff5b5c0f76c03c19ee",
+      "slots": 400,
+      "completions": 368,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7277,
+      "cutoff": 10,
+      "measured_completions": 287,
+      "measured_per_pair": {
+        "0-1": 80,
+        "0-3": 164,
+        "1-2": 43
+      },
+      "measured_sources": {
+        "planned": 227,
+        "cache": 60
+      },
+      "slots": 400,
+      "completions": 374,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7277,
+      "cutoff": null,
+      "measured_completions": 288,
+      "measured_per_pair": {
+        "0-1": 80,
+        "0-3": 165,
+        "1-2": 43
+      },
+      "measured_sources": {
+        "planned": 224,
+        "cache": 64
+      },
+      "slots": 400,
+      "completions": 374,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7278-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "2cdc4071ae399f1b9049f32627a147a1ad9d9b18d3b131b3e1c6ed09d6edfcca",
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7278-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "16f21dc144160afbc67cc748e95dae729731297c56b13b932508621fbedac665",
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 2
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7278-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "bfcbf9c572778586fd3c7ae758367c47661708cee4c2989bd5c85717a293ce24",
+      "slots": 400,
+      "completions": 366,
+      "final_pairs": 2
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7278,
+      "cutoff": 10,
+      "measured_completions": 273,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 164,
+        "1-2": 32
+      },
+      "measured_sources": {
+        "cache": 68,
+        "planned": 205
+      },
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7278,
+      "cutoff": null,
+      "measured_completions": 273,
+      "measured_per_pair": {
+        "0-1": 77,
+        "0-3": 164,
+        "1-2": 32
+      },
+      "measured_sources": {
+        "cache": 79,
+        "planned": 194
+      },
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 3
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7279-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "6cc0a093f98ddaa53249cc625b4e2589490e61119325c14e6e15b261d31fc235",
+      "slots": 400,
+      "completions": 343,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7279-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "b84f47339f09e021b6b9e0a1e62de1603796d63f2fd2a5531a05463e72cd2157",
+      "slots": 400,
+      "completions": 344,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7279-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "f71967b2a1c3bd2339583c6dc8e957ed93a8b76c75def43f9539ad36ffcd35b6",
+      "slots": 400,
+      "completions": 344,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7279,
+      "cutoff": 10,
+      "measured_completions": 249,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 140,
+        "1-2": 45
+      },
+      "measured_sources": {
+        "planned": 186,
+        "cache": 63
+      },
+      "slots": 400,
+      "completions": 344,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7279,
+      "cutoff": null,
+      "measured_completions": 249,
+      "measured_per_pair": {
+        "0-1": 64,
+        "0-3": 140,
+        "1-2": 45
+      },
+      "measured_sources": {
+        "planned": 188,
+        "cache": 61
+      },
+      "slots": 400,
+      "completions": 344,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7280-QCAST-Slot-concurrent_per_pair.json.gz",
+      "archive_sha256": "ad73efecf48f7b3e371956a0f20a358d95601bbd9e74fe15912f090d506f9f18",
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 0
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7280-POQI-Persistent-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "bc7dcd108761e493f03896f44c715419c85d439581ab26f3065ccc77fb78b244",
+      "slots": 400,
+      "completions": 357,
+      "final_pairs": 1
+    },
+    {
+      "archive": "results/qcast/concurrent-main-01/runs/diamond-m4-p1.0-7280-POQI-Cutoff10-pressure_relaxed-concurrent_per_pair.json.gz",
+      "archive_sha256": "9a6adb70211a714fe80d8f38753aae3c02f14b50a0cf063ff0717b865b622869",
+      "slots": 400,
+      "completions": 357,
+      "final_pairs": 1
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7280,
+      "cutoff": 10,
+      "measured_completions": 263,
+      "measured_per_pair": {
+        "0-1": 65,
+        "0-3": 152,
+        "1-2": 46
+      },
+      "measured_sources": {
+        "planned": 199,
+        "cache": 64
+      },
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 3
+    },
+    {
+      "topology": "diamond",
+      "arm": "hybrid",
+      "memory": 4,
+      "p": 1.0,
+      "seed": 7280,
+      "cutoff": null,
+      "measured_completions": 263,
+      "measured_per_pair": {
+        "0-1": 65,
+        "0-3": 152,
+        "1-2": 46
+      },
+      "measured_sources": {
+        "planned": 202,
+        "cache": 61
+      },
+      "slots": 400,
+      "completions": 367,
+      "final_pairs": 3
+    }
+  ]
+}

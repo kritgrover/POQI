@@ -37,7 +37,7 @@ ARMS = (
 METRICS = ("satisfaction", "restricted_wait", "outage_share", "end_backlog")
 
 
-def summarize_arm(cell, seed, arm, policy, shuffled, edges, rates, by_pair, clocks):
+def summarize_arm(cell, seed, arm, policy, shuffled, edges, rates, by_pair, clocks, *, include_cohort=False):
     engine = SlottedProtocol(edges, cell.slots, policy=policy, seed=seed,
                              cutoff=cell.lifetime, max_length=cell.nodes-1,
                              swap_attempt=.5 if policy == "srs" else 1.)
@@ -61,6 +61,7 @@ def summarize_arm(cell, seed, arm, policy, shuffled, edges, rates, by_pair, cloc
     summary = sum_classes(outcomes, HORIZON-WARMUP)
     assert summary["end_backlog"] == engine.pending
     return {"arm": arm, "seed": seed, "load": cell.load, "generation": cell.generation,
+            **({"unfinished_window_arrivals": summary["unfinished_window_arrivals"]} if include_cohort else {}),
             **{key: summary[key] for key in (*METRICS, "completed", "offered", "nominal_offered")},
             **{key: engine.counters[key]-start_counts[key]
                for key in ("attempts", "admitted", "swaps", "dropped")}}

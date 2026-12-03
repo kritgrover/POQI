@@ -1,0 +1,21 @@
+{
+  "trajectories": 328,
+  "slots": 262400,
+  "paired_blocks": 48,
+  "cells_checked": 1561,
+  "contrasts_checked": 2676,
+  "wire_categories_per_seed": 10,
+  "zero_service_distinct_runs": 34,
+  "zero_service_by_arm": {
+    "balancing": 16,
+    "guarded": 6,
+    "poqi": 6,
+    "guarded_hybrid": 3,
+    "hybrid": 3
+  },
+  "sha256": {
+    "runs.jsonl.gz": "2abb0c711f32802be61178622e805bb99b831e7711479d9154b563798f26c4c4",
+    "cells.csv.gz": "1ddfc2ecf090144845bfec7ff89ccf81fb4a1694c3dc99c641e6ad2d6b8543a8",
+    "paired.csv.gz": "6209fb9b22b4d5a3440805d9439e817adf004101ed6ddc4ad90f07e7c448470c"
+  }
+}

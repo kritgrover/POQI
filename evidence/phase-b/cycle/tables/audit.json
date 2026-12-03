@@ -1,0 +1,12 @@
+{
+  "trajectory_count": 192,
+  "matching_full_records": 144,
+  "archive_sha256": "cecc57e6cf14b488c65a9b42a218adcaa4b6990e00242d2090de634151a24eda",
+  "heldout_rows_matching_every_archived_field": 36,
+  "archived_cycle_controls": [
+    "srs50",
+    "pressure",
+    "pre_drop"
+  ],
+  "statistics": "Equal-weight seed estimates, within-seed contrasts and pointwise two-sided 95% Student-t intervals; n counts defined ratios."
+}

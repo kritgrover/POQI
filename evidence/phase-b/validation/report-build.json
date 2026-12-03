@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "pages": 17,
+  "phase_a_commit": "090c931",
+  "phase_a_git_blobs": {
+    "source": "3adcd5fa0d6032844e2ffaa3c93508df761e4b13",
+    "pdf": "fd16fe9223e90ad7e2a699a2c8ac9cf580ea9e2e"
+  },
+  "build_command": "tectonic --only-cached --keep-logs --outdir results/phase-b/report-build-03 report/guarded-pressure.tex",
+  "compiler": "Tectonic 0.17.0+20260731",
+  "page_check": "All 17 rendered pages inspected. Final TeX log free of overfull boxes or unresolved references.",
+  "sha256": {
+    "report/guarded-pressure.tex": "16332c5c5cef27897535afc568f83a2c319e2f60fb70db2832a2b8c267cdc629",
+    "report/phase-b-common.tex": "94f02655c3e0550033fcc306f1f3d23aace19e3481de3a6bed8acc6aa0c16729",
+    "report/phase-b-cycle.tex": "9f9a445bdb7d1735567af0919ddebc46e2204b48e83baa0c9b3f6e3046ca767e",
+    "report/phase-b-overlay.tex": "37a8d09492dd463fb39f3d3f05ad59f18860d252a512bad7604ed1bceda58656",
+    "report/guarded-pressure.pdf": "404125f4057d3628d60c4d1ff660f5627ffd213cc90497555a8a5f2db9ee9e12",
+    "results/phase-b/report-build-03/guarded-pressure.log": "f0069eb8ce9282c8a4c0fc6bc83d936a012d79b33151ba03e6dc2ed4cad99c68"
+  }
+}

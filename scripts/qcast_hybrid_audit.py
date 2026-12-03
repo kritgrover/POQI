@@ -70,7 +70,28 @@ def _native_paths(native, channels, active):
     return {pair: list(paths[pair]) for pair in active}, count
 
 
-def _check_cache_settlement(row, live, cache_successes, channels, cutoff, end, births):
+def _guarded_choice(live, pivot, partners, relaxed, memory, quotas):
+    """Enumerate compatible input pairs in deadline, admission and identifier order."""
+    incident = [r for r in live.values() if pivot in r["endpoints"]]
+    origin = {r["id"]: next(o["neighbor"] for o in r["origins"] if o["node"] == pivot) for r in incident}
+    held = Counter(origin.values())
+    def oldest_first(partner):
+        return sorted((r for r in incident if partner in r["endpoints"]),
+                      key=lambda r: (r["deadline_tick"] if r["deadline_tick"] is not None else math.inf,
+                                     r["admitted_tick"], r["id"]))
+    for left in oldest_first(partners[0]):
+        for right in oldest_first(partners[1]):
+            a, b = origin[left["id"]], origin[right["id"]]
+            if a == b:
+                continue
+            if (not relaxed or len(incident) == memory or
+                    any(held[k] >= quotas[pivot, k] > 0 for k in (a, b))):
+                return [left["id"], right["id"]]
+    return None
+
+
+def _check_cache_settlement(row, live, cache_successes, channels, cutoff, end, births,
+                            arm=None, memory=None, quotas=None):
     settled = row.get("settled")
     if not settled:
         require(not live and not cache_successes and row["expired_pairs"] == 0, "cache inventory missing")
@@ -99,11 +120,24 @@ def _check_cache_settlement(row, live, cache_successes, channels, cutoff, end, b
         pivot, ids = event["pivot"], event["removed"]
         require(event["kind"] == "swap" and event["tick"] == end and len(ids) == len(set(ids)) == 2,
                 "invalid cache swap")
+        guarded = arm in {"guarded", "guarded_hybrid"}
+        if guarded or arm == "balancing":
+            ends = event["created"][0]["endpoints"]
+            counts = Counter(tuple(r["endpoints"]) for r in live.values())
+            minimum = min(counts[tuple(sorted((pivot, x)))] for x in ends)
+            out = counts[tuple(ends)]
+            relaxed = bool(event.get("pressure_relaxed"))
+            require((relaxed and guarded and out == minimum - 1) or
+                    (not relaxed and out + 1 <= minimum - 1), "wrong swap predicate")
+            if guarded:
+                require(ids == _guarded_choice(live, pivot, ends, relaxed, memory, quotas),
+                        "wrong guarded input, origin or pressure")
         remaining_origins, deadlines = [], []
         for identifier in ids:
             parent = live.get(identifier)
             require(parent is not None and pivot in parent["endpoints"], "missing swap input")
-            require(identifier == oldest(live, tuple(parent["endpoints"])), "wrong swap input age")
+            if not guarded:
+                require(identifier == oldest(live, tuple(parent["endpoints"])), "wrong swap input age")
             remaining_origins.extend(origin for origin in parent["origins"] if origin["node"] != pivot)
             if parent["deadline_tick"] is not None:
                 deadlines.append(parent["deadline_tick"])
@@ -222,9 +256,10 @@ def audit(data):
         planned_lanes = native["assigned"] if native else []
         occupied, origins = occupancy(live, nodes)
         require(row["plan_free"] == [memory - value for value in occupied], "residual planning capacity")
-        expected_active = [list(pair) for pair in active] if data["arm"] != "poqi" else []
+        uses_planner = data["arm"] in {"hybrid", "qcast", "guarded_hybrid"}
+        expected_active = [list(pair) for pair in active] if uses_planner else []
         require(row["planner_active"] == expected_active and row["plan_assigned"] == planned_lanes and
-                bool(native) == (data["arm"] != "poqi"), "wrong planner activation")
+                bool(native) == uses_planner, "wrong planner activation")
         for lane in planned_lanes:
             for node in channels[lane][:2]:
                 occupied[node] += 1
@@ -247,7 +282,7 @@ def audit(data):
         require(row["storage_qubit_time"] == 2 * len(live) and row["qubit_time"] == sum(occupied),
                 "allocated qubit-time")
         swaps = _check_cache_settlement(row, live, [i for i in successes if i not in planned_set],
-                                        channels, data["cutoff"], start + 1, births)
+                                        channels, data["cutoff"], start + 1, births, data["arm"], memory, quotas)
         end_ids, end_sources = _service(queue, live, planned, start + 1, requests, "proactive", completed, births)
         require(end_ids == row["end_completed"], "wrong end service or pending request ordering")
         sources = start_sources + end_sources

@@ -1,0 +1,50 @@
+\subsection{Eviction versus corrected balancing on the same cycle}
+At four slots per node on the eight-cycle, pre-attempt eviction served 96.93\% of nominal nonneighbor demand and corrected balancing served 44.12\%. The paired difference was 52.81 percentage points [33.91, 71.72]. Both policies swapped in all 12 runs. The twelve-cycle reproduced the direction, with a gain of 70.94 points [62.29, 79.59]. These comparisons change both the swapping predicate and the eviction rule. Comparing eviction with guarded pressure alone isolates the contribution of eviction.
+
+Each seed fixes the same arrivals, shuffled physical edge order and generation outcomes across arms. From an empty cycle, each edge gets one opportunity per slot with success probability 0.5. Each node divides its slots equally between its two generation origins. Twelve seeds (12101--12112) each draw three nonneighbor classes on eight nodes or eight on twelve nodes. Their hop-weighted load is 10\% of expected successful elementary opportunities. At each slot, expiry precedes generation, then swaps succeed with probability one, outputs above \(n-1\) elementary links are removed, and FIFO service drains each pair. Outputs inherit the earliest physical expiry at age ten. Balancing and both pressure arms visit pivots in ascending order until quiescent. SRS retains its simultaneous selection and native randomized visitation with swap probability 0.5.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrrrrr@{}}\toprule
+Cycle/slots & Policy & Service & Unfinished & Wait & Attempts & Swaps & Evictions & Zero\\
+            &        & (\%) & (\%) & (slots) & \multicolumn{3}{c}{per completion} & /12\\\midrule
+8/2 & Eviction   & 92.56 & 15.59 & 43.15 & 52.48 & 18.19 & 7.17 & 0\\
+    & Balancing  & 0 & 100 & 50.00 & -- & -- & -- & 12\\
+    & Guard only & 69.98 & 44.72 & 49.42 & 33.84 & 13.81 & 0 & 0\\
+    & SRS        & 79.93 & 33.25 & 48.20 & 27.28 & 10.83 & 0 & 0\\\addlinespace
+8/4 & Eviction   & 96.93 & 8.38 & 31.87 & 55.30 & 20.13 & 5.98 & 0\\
+    & Balancing  & 44.12 & 57.05 & 36.79 & 39.34 & 8.80 & 0 & 3\\
+    & Guard only & 97.76 & 7.81 & 33.15 & 46.90 & 20.18 & 0 & 0\\
+    & SRS        & 99.32 & 5.58 & 33.52 & 39.98 & 16.66 & 0 & 0\\\addlinespace
+12/2& Eviction   & 87.58 & 19.36 & 40.01 & 75.89 & 26.44 & 10.64 & 0\\
+    & Balancing  & 0 & 100 & 50.00 & -- & -- & -- & 12\\
+    & Guard only & 87.19 & 20.75 & 43.90 & 42.14 & 18.52 & 0 & 0\\
+    & SRS        & 84.98 & 22.99 & 42.76 & 36.28 & 15.58 & 0 & 0\\\addlinespace
+12/4& Eviction   & 91.60 & 13.88 & 33.24 & 80.17 & 29.63 & 9.13 & 0\\
+    & Balancing  & 20.66 & 79.65 & 42.08 & 175.50 & 39.23 & 0 & 1\\
+    & Guard only & 95.31 & 8.18 & 31.05 & 64.98 & 28.77 & 0 & 0\\
+    & SRS        & 97.69 & 6.42 & 31.70 & 54.70 & 23.54 & 0 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+\src{Equal-weight seed means over slots 500--1999. Service divides window completions (including warm-up backlog) by nominal arrivals. Unfinished divides unfinished window arrivals by realized window arrivals. Wait caps each window arrival with 50 slots of follow-up at 50, including unfinished requests. Operation counts use the same window, include failed generation trials, and count individual evicted pairs. Each cost ratio is defined only for seeds with a completion. The last column counts zero-service seeds. Seed records and paired intervals for costs and waits are in \rec{evidence/phase-b/cycle/tables/}.}
+
+With two slots, a pivot starts with one slot per neighbor. Before a first swap, each elementary input buffer holds at most one pair. With empty output the ordinary balancing predicate requires two pairs in each input buffer. Expiry and fresh generation preserve this bound, and the workload contains only nonneighbors. Balancing therefore has zero swaps and zero service at either cycle size, for any horizon. It still paid for 26,121 and 39,255 generation trials, respectively, across the 12 measurement windows.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+ & \multicolumn{3}{c}{Eviction minus comparator, percentage points [95\% interval]}\\
+Cycle/slots & Balancing & Guard only & SRS\\\midrule
+8/2  & 92.6 [88.9, 96.2] & 22.6 [14.2, 30.9] & 12.6 [7.0, 18.2]\\
+8/4  & 52.8 [33.9, 71.7] & $-0.8$ [$-6.5$, 4.8] & $-2.4$ [$-6.4$, 1.6]\\
+12/2 & 87.6 [83.9, 91.3] & 0.4 [$-4.0$, 4.8] & 2.6 [$-1.3$, 6.5]\\
+12/4 & 70.9 [62.3, 79.6] & $-3.7$ [$-6.4$, $-1.0$] & $-6.1$ [$-10.2$, $-2.0$]\\\bottomrule
+\end{tabular}
+\end{center}
+\src{Two-sided, pointwise Student t intervals on 12 within-seed differences. Exact archive comparison recovered every saved field of all 144 control trajectories, including input fingerprints, costs and pair-level interruption lengths. Records in \rec{evidence/phase-b/cycle/runs.jsonl.gz}.}
+
+\subsection{What the held-out visit-order result measures}
+A pivot visit gives one node a turn to examine its current pairs and perform an eligible swap. The sequential order of pivot visits within a slot can change the inventory seen by later nodes. The physical edges have a separate generation order. The diagnostic discovered the order effect on seeds 12101--12112. A directional prediction that shuffling would improve service was frozen before running 13101--13112. No tuning or further sweeps used the held-out seeds.
+
+On the lossless eight-cycle, a normalized load of 5\% preserves the lossy study's absolute arrival law. With two origin-reserved slots, perfect synchronous generation and swaps, immediate pre-attempt eviction, a path limit of at least six links and post-swap service, each slot starts swapping on a full elementary cycle. Each visited pivot contracts the cycle until the last three form a triangle. There, every candidate output already exists. The three edges of that final triangle are the entire service set in that slot. In ascending order only one nonneighbor pair, \((5,7)\), survives. Every held-out workload omitted it. Inventory kept changing every slot while these requests starved.
+
+Over slots 500--1999, fixed eviction, shuffled eviction and SRS respectively delivered 0, 99.63 and 84.03\% of nominal arrivals (mean of 12 seed-level ratios). The prespecified shuffled-minus-fixed gain was 99.63 points [95.37, 103.88]. Pooling window completions over realized arrivals gives \(2612/2618=99.77\%\) under shuffling. Of those completions, 22 served pre-window arrivals. Of the 2,618 requests that \emph{arrived} in the window, 2,590 (98.93\%) finished under shuffling, 2,005 (76.59\%) under SRS and zero under fixed order. Respectively 28, 613 and 2,618 remained unfinished.
+\par\src{Frozen protocol, 36 saved observations and contrasts in \rec{evidence/matched-lossless/holdout/}. The FIFO replay reproduced every saved field and added arrival-cohort counts in \rec{evidence/phase-b/cycle/tables/heldout-cohort.csv}.}
