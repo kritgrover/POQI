@@ -1,0 +1,102 @@
+\subsection{A common interface for the five policies}\label{sec:interface}
+The three-node chain, four-node diamond and eight-cycle share the following opportunity clock. The cycle here has two lanes per edge and a fixed antipodal workload. The preceding eviction experiment has one lane per edge and samples its demand classes. Comparisons below pair policies within each physical condition.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.75\linewidth}@{}}\toprule
+Boundary or policy & Physical resources, information and actions\\\midrule
+Start of slot & All arms start empty. Admit newly visible Poisson requests at integer boundaries. Drain exact persistent hits in per-pair FIFO order. A request arriving during the last slot enters the censored cohort but has no further planning boundary.\\
+Information & Everyone has the topology, memory, lane widths, link probabilities, demand classes and stationary mean rates. No arm sees future arrival realizations or lane results. The two proactive policies consult demand only for service. Q-CAST sees one entry per active class in sorted pair order. The overlay also uses current queue counts.\\
+Physical commitment & Two simultaneous lanes per edge. A trial commits one qubit at each endpoint and a distinct lane for the full slot, even on failure. Previously stored pairs occupy one qubit at each remote endpoint. Port concurrency is represented by the lanes and hard slots.\\
+End of slot & Successful generation has probability 0.5 on every attempted lane. The same seed fixes all potential lane results, lane order and arrivals. Expire due stock, settle successful swaps (\(q=1,D=1\)), then serve previously visible requests per pair. Each verified physical ebit retires at most one request.\\
+Quality & A finite deadline is inherited from the oldest physical constituent. The abstract comparison accepts every live ebit. Physical fidelity, purification time and independent optical port contention are outside this clock.\\\midrule
+Corrected balancing & Persistent stock has fixed per-origin reservations. The ordinary count predicate governs proactive swaps. Unused physical-origin quota cannot be borrowed.\\
+Guarded pressure & Same admission, age, service and quotas. Uses the ordinary and pressure-relaxed predicates, with different physical origins at each swap pivot.\\
+Native-reset Q-CAST & Pinned author code at \texttt{0a0251d} allocates primary and recovery paths from free node totals before heralds. It resolves recovery and swaps on committed outcomes, counts only endpoint-verified deliveries, and clears residual stock each slot \cite{qcast}.\\
+Guarded hybrid & Exact cache hits first. On a miss Q-CAST reserves residual \emph{physical} qubits and lanes. Guarded pressure fills spare resources under its original quotas. Planned output serves first at slot end and unused planned output resets. The released hybrid and persistent cache use unguarded relaxation and are replay controls.\\
+Storage overlay & A central planner leases existing stock and reserves physical trials jointly against free node totals. Only designated storage endpoints retain stock, with explicit capacity for connectors. The next subsection gives the source LP, online objective and integer execution rule.\\\bottomrule
+\end{tabular}\end{center}
+Planner reservations can use a lane whose proactive origin quota is full. The guarded standalone and hybrid use the same cache predicate. A hybrid--standalone difference therefore includes the planner's use of pooled residual slots. The native reference preserves the released implementation's path and width choices. The published routing protocol, the subsequent author code, and its integration here have different clocks and service definitions.
+
+\clearpage
+\input{phase-b-overlay}
+
+\clearpage
+\subsection{Useful service on the chain, diamond and cycle}\label{sec:five}
+The eight paired seeds (9271--9278) come from the archived design. We used them for exact regression. Each trajectory runs for 800 slots from empty. Rates count one-use completions at times \((200,800]\), including requests queued before measurement. Offered Poisson rates per slot are \(0.75\) for chain \(02\), \(0.50,0.25,0.15\) for diamond \(03,01,12\), and \(0.12,0.08\) for cycle \(04,15\). Uncertainty comes from within-seed differences and two-sided pointwise 95\% Student intervals.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr rrrrr@{}}\toprule
+ & Slots & Life & Balancing & Guarded & Q-CAST & Guarded hybrid & Overlay\\\midrule
+Chain & 2 & 10 & 0 & .3712 & .2529 & .2529 & .2510\\
+ & 4 & 10 & .3648 & .6204 & .6169 & .6173 & .4944\\
+Diamond & 2 & 10 & .2506 & .3079 & .5875 & .6312 & .3935\\
+ & 2 & \(\infty\) & .2506 & .0621 & .5875 & .3177 & .3935\\
+ & 4 & 10 & .5744 & .7304 & .9108 & .9098 & .6208\\
+Eight-cycle & 4 & 10 & 0 & .1860 & .2060 & .2052 & .1325\\\bottomrule
+\end{tabular}\end{center}
+\src{Mean requests completed per slot. Six small-network cells, five policies and two historical controls give 328 distinct trajectories (262,400 slots), reusing eight reset trajectories across the diamond lifetimes. The records in \rec{evidence/phase-b/common/} include all pairwise contrasts among the five policies and both guard ablations.}
+
+\lead{Expiry changed the sign of the hybrid advantage.} On the two-slot diamond the guarded hybrid gained \(0.0438\) completions/slot over Q-CAST at lifetime ten \([0.0381,0.0494]\). The hybrid had zero immediate hits. It served 2,625 requests through planning and 405 from proactive stock at slot end, against 2,820 native completions. With unlimited retention the paired difference was \(-0.2698\) \([-0.5059,-0.0337]\), with zero measured service in 3/8 hybrid and 6/8 guarded standalone runs. At two slots the guard and the released unguarded hybrid had identical throughput in both cells. At four slots the standalone guard gained \(0.1217\) [0.0943, 0.1490] over released pressure on the diamond.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Two-slot diamond & Service / & Cohort & Censored & Attempts / & Swaps / & Unserved\\
+lifetime ten & nominal (\%) & done (\%) & wait & completion & completion & pair 1--2\\\midrule
+Balancing & 27.85 & 27.39 & 216.83 & 4.12 & 0 & 8/8\\
+Guarded pressure & 34.21 & 24.83 & 233.17 & 5.35 & 1.26 & 0/8\\
+Native Q-CAST & 65.28 & 58.64 & 136.44 & 5.76 & .57 & 8/8\\
+Guarded hybrid & 70.14 & 64.66 & 115.21 & 5.37 & .60 & 6/8\\
+Storage overlay & 43.73 & 30.61 & 213.91 & 4.33 & .36 & 8/8\\\bottomrule
+\end{tabular}\end{center}
+\src{Equal-weight seed means. Each request arriving in [200, 800) contributes waiting time to completion or the horizon. The last column counts seeds with zero window completions on diagonal 1--2. Balancing serves the adjacent class 0--1 even when it cannot swap. All five use zero deliberate evictions in these common cells.}
+
+On the four-slot antipodal cycle, balancing made 347--363 measured swaps per seed but served neither requested pair. The attempts and swaps per completion are undefined in all eight runs. The seed records retain the physical expenditures.
+
+\clearpage
+\subsection{Classical traffic on a declared transport}\label{sec:messages}
+Node 0 hosts the controller. Reliable unicast follows shortest physical paths; local actions require no packet. Every arm uses the same transport. A logical packet of \(b\) bytes traversing \(h\) links counts once, contributes \(b\) endpoint bytes, \(h\) hop transmissions and \(bh\) byte-hops. Wire sizes below are modeling assumptions. A centralized controller tracks swap outcomes and remote pair identities. Its calculations, cache lookups and solver calls carry no per-call network charge.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}>{\raggedright\arraybackslash}p{.74\linewidth}@{}}\toprule
+Operation & Modeled packets, including failures and periodic updates\\\midrule
+Discovery and state & 16-byte HELLO in each direction on every edge at startup (separately itemized) and every 32 slots. Each node reports state every slot, 24 bytes plus 12 per live local half before start service.\\
+Demand & Each endpoint sends one 24-byte registration when a request first becomes visible. The controller retains pending requests.\\
+Reservation and reply & One descriptor and one 16-byte acknowledgement per distinct participating node per committed route. Descriptor size is 24 bytes plus 2 per route node and 2 per physical lane. Q-CAST pays for major and recovery allocations, the overlay for integer jobs and proactive caches for each selected lane.\\
+Heralds and swaps & Every attempted lane sends a 16-byte success/failure herald from the lower endpoint to its peer and to the controller. Every measured swap has a 24-byte instruction to its pivot and a 16-byte outcome back.\\
+Invalidation and release & Destroying an expired, evicted or reset pair or an unusable overlay fragment costs a 16-byte invalidation to each endpoint. Service carries a 20-byte release/frame message to each endpoint. Trial reservations self-release at the slot boundary.\\\bottomrule
+\end{tabular}\end{center}
+
+On the two-slot diamond with lifetime ten, the marginal traffic of adding proactive stock to the planner was 0.39 modeled packets per slot, and 0.40 additional hop transmissions per slot. The table gives seed means per measured slot. Startup is separate.
+
+\begin{center}\small\begin{tabular}{@{}lrrr@{}}\toprule
+Policy & Logical packets/slot & Bytes/slot & Hop transmissions/slot\\\midrule
+Balancing & 9.04 & 254.4 & 11.37\\
+Guarded pressure & 12.36 & 300.6 & 15.54\\
+Native Q-CAST & 17.55 & 373.0 & 22.51\\
+Guarded hybrid & 17.94 & 388.3 & 22.90\\
+Storage overlay & 11.12 & 241.6 & 14.11\\\bottomrule
+\end{tabular}\end{center}
+
+Three hand calculations check these prices on actual engine traces. On a perfect two-slot chain, four lane trials over two ticks produce two center swaps, serve one request and leave one pair. On the lossy diamond, four commitments fill all eight endpoint slots. Only links \(13,23\) succeed, so neither candidate path completes; the reset invalidates both pairs. On the eight-cycle, eight elementary successes fill all sixteen slots, balancing cannot swap, and all eight pairs expire after the following slot. The respective operating totals are 28, 22 and 71 packets, 592, 456 and 1,620 bytes, and 36, 30 and 155 hop transmissions. Startup adds 4, 8 and 16 one-hop packets. Individual category and byte-hop balances are saved for all three.
+\par\src{Transport and hand calculations in \rec{scripts/phase_b_messages.py}, \rec{scripts/phase_b_handchecks.py} and \rec{evidence/phase-b/handchecks/hand-traces.json}. No propagation time, link contention, packet loss or delayed distributed protocol is simulated.}
+
+\clearpage
+\subsection{Where the throughput comparison remains unresolved}
+The table lists every primary-arm pair for which the pointwise paired 95\% interval for the throughput difference includes zero. A narrow interval near zero describes these eight paired observations. There was no prespecified equivalence margin or held-out ranking test.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.24\linewidth}>{\raggedright\arraybackslash}p{.70\linewidth}@{}}\toprule
+Condition & Comparisons with an interval containing zero\\\midrule
+Chain, 2 slots, life 10 & Native Q-CAST and the guarded hybrid had equal measured rates in each seed. Each comparison with the overlay also included zero.\\
+Chain, 4 slots, life 10 & All three pairwise comparisons among guarded pressure, native Q-CAST and the guarded hybrid.\\
+Diamond, 2 slots, life 10 & All ten primary-arm throughput contrasts had intervals excluding zero. The service disparity by diagonal remains material.\\
+Diamond, 2 slots, unlimited & Guarded hybrid versus balancing, guarded pressure and the overlay. Hybrid minus overlay was $-0.0758$ [$-0.3128,0.1611$] completions/slot.\\
+Diamond and cycle, 4 slots, life 10 & Native Q-CAST versus the guarded hybrid on each topology.\\\bottomrule
+\end{tabular}\end{center}
+\src{Pointwise comparison of 10 pairs of policies per condition in \rec{evidence/phase-b/common/paired.csv.gz}. The two guard ablations are additional contrasts. A general ranking across storage placements, workloads and graph sizes remains open.}
+\subsection{Baseline replay and the Phase B exit}
+Before extending the comparison, the common driver reproduced 136 native and historical cache trajectories byte for byte, including primary and recovery paths, lane decisions, storage and FIFO service. A separate replay recovered 150 earlier baseline trajectories and audited 80 historical hybrid runs. The fresh native reference passed 16 controlled cases, 17 path allocations, two independently computed routing metrics and the seeded reset tests. The per-pair and global FIFO controls are reported below.
+
+An independent physical review checked all 262,400 slots, including 473,307 failed trials. Across the five arms and two historical controls on each of three topologies, changing a later arrival preserved the prior trajectory; changing first-slot heralds preserved the prior commitments. The numerical reviewer independently reconciled 1,561 cell estimates and 2,676 paired contrasts to the common records, checked the cycle tables and held-out cohorts, and retained all zero-service runs. The full suite passed 872 tests. These results close the small-network comparison gate. The physical and workload records can now support Phase C's separate blocking and throughput-fraction checks; their predictive validation remains ahead.
+\par\src{Reproduction instructions in \rec{Phase_B_Reproduction.md}. Independent reviews, scripts and check totals in \rec{evidence/phase-b/reviews/}.}
+

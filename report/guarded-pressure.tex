@@ -1,10 +1,10 @@
 % From the repository root: tectonic --outdir report report/guarded-pressure.tex
-% Self-contained LaTeX source. The bibliography and vector figure are embedded.
+% Compile the main source with the three phase-b-*.tex files in the same directory.
 \documentclass[11pt,letterpaper]{article}
 \usepackage[left=.87in,right=.87in,top=.82in,bottom=.83in,headheight=15pt,headsep=16pt,footskip=24pt]{geometry}
 \usepackage{amsmath,amssymb,booktabs,array,xcolor,graphicx}
 \usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
-\hypersetup{pdftitle={Guarded pressure on a finite-memory quantum repeater},pdfsubject={Saturated throughput, offered-load stability and finite-memory evidence},pdfauthor={POQI project}}
+\hypersetup{pdftitle={Guarded pressure on a finite-memory quantum repeater},pdfsubject={Saturated throughput, offered-load stability and matched small-network policy comparisons},pdfauthor={POQI project}}
 \definecolor{ink}{HTML}{17364A}
 \definecolor{accent}{HTML}{006C68}
 \definecolor{soft}{HTML}{EAF4F2}
@@ -34,7 +34,7 @@
 \setlength{\emergencystretch}{1.3em}
 \raggedbottom
 \begin{document}
-\kicker{SUPERVISOR TECHNICAL REPORT \hfill 1 DECEMBER 2026}
+\kicker{SUPERVISOR TECHNICAL REPORT \hfill PHASE B REVISION / 3 DECEMBER 2026}
 \par\vspace{4pt}
 {\fontsize{25}{29}\selectfont\sffamily\bfseries\color{ink}Guarded pressure on a finite-memory\\quantum repeater\par}
 \smallskip
@@ -81,7 +81,13 @@ Offered rate & Recurrence & \(\lim C(t)/t\) & \(\lim Q(t)/t\)\\\midrule
 \src{Witnesses in \rec{evidence/theory/uncapped-freezes.json}. Slotted runs in \rec{evidence/prior/qcast/guarded-diamond-02/}.}
 
 \clearpage
-\section{Evaluation}\label{sec:eval}
+\section{Matched small-network comparisons}\label{sec:eval}
+\input{phase-b-cycle}
+\clearpage
+\input{phase-b-common}
+
+\clearpage
+\section{Earlier experiments and executable checks}
 \subsection{What the executable checks establish}
 Single-event replays check the simulator's inventory, origins and service against the proofs. Saturation was emulated by preloading enough requests to keep one waiting across the event. The saved checks reproduced on this checkout comprise 1,030 reachable one-generation transitions at \(M=1,\dots,16\) and 96 stationary reward checks at \((u,v)=(1,1),(1,2),(2,1)\). Unguarded offered demand has 87 transitions from 29 representatives including both traps. Guarded pressure has 51 from 17 representatives (eight idle inventories and three busy inventories at \(q=1,2,3\)), plus 486 saturated transitions matched against unguarded pressure. Beyond these representatives, the busy update depends only on inventory and whether a completion empties the queue. A finite first-passage check at critical unit-link load bounds lock probability only by \([0.98966,1]\). The critical extinction argument gives probability one.
 \par\src{Source records in \rec{evidence/prior/saturated-chain-theorem-02/} (checks, transitions, probabilities) and \rec{evidence/prior/guarded-chain-01/check.json}.}
@@ -123,27 +129,7 @@ All sampled & \(16/84\) & \(21/84\) & \(\mathbf{84/84}\) & \(\mathbf{84/84}\) & 
 \caption{Demand classes receiving at least one completion on an open \(4\times4\) grid. Each denominator counts pair--seed observations at that distance in \([500,2000)\), with 14 sampled nonneighbor pairs per seed, unit link rates, reserved memory, no recovery or expiry. The same six seeds drive every column. Pairs are distinct within each seed and can recur across seeds. Counts from \rec{evidence/recovery/reserved/runs.json.gz}.}\label{fig:grid}
 \end{figure}
 
-\subsection{Recovery changes the cost of service on a cycle}
-On the separate synchronous eight-node cycle, each edge has one fallible generation opportunity per slot (\(p=0.5\)), each node has two origin-reserved slots, swaps succeed and lifetime is ten slots. Service follows swapping, per pair. Three sampled nonneighbor classes carry 10\% of potential generation in hop-weighted demand. Across 12 matched seeds and 1,500 slots after 500 warm-up slots, oriented pressure with pre-attempt eviction served 92.6\% of nominal core demand, single random swap (SRS, swap-attempt probability 0.5) served 79.9\%, and oriented pressure alone served 70.0\%. Eviction gained 12.6 percentage points [7.0, 18.2] over SRS, at 52.48 versus 27.28 attempts per completion. Eviction can discard stock even when the replacement fails. The realized window-arrival cohort still had 15.6\%, 33.3\%, and 44.7\% unfinished, respectively. Cost and service are seed-level ratios. Window completions include old requests. With 12 nodes and four slots, the paired eviction--SRS difference was \(-6.1\) points [\(-10.2,-2.0\)].\par
-\src{Source records in \rec{evidence/matched/runs.jsonl.gz} and \rec{evidence/matched/paired.csv}. Paired intervals are pointwise 95\% across seeds.}
-
-\clearpage
-\subsection{Visit order and route planning}
-On the lossless eight-cycle, a frozen test compared fixed and freshly shuffled pivot order per slot. Five percent normalized load preserves the lossy study's absolute demand law. With one slot per origin, perfect synchronous generation and swaps, immediate pre-attempt eviction, post-swap service, and a path-length limit of at least six on this eight-cycle, each slot begins swapping on a full elementary cycle. A visited pivot contracts the cycle until only three nodes remain. There, the candidate output already exists and the pressure test fails. The last three pivots therefore determine all serviceable pairs. In ascending order only one nonneighbor pair, \((5,7)\), survives. All twelve held-out demand sets omit it.
-
-For 12 fresh seeds (13101--13112) in the 1,500-slot window after 500 slots, fixed eviction, shuffled eviction and SRS completed respectively 0, 99.63 and 84.03\% of \emph{nominal} core arrivals (equal weight per seed). Shuffling gained 99.63 points [95.37, 103.88]. Pooled shuffled completions divided by realized window arrivals give \(2612/2618=99.77\%\). Old backlog can contribute to the numerator. For the window-arrival cohort, fixed order left all 2,618 unfinished. The saved per-seed totals bound shuffled unfinished arrivals between 12 and 28. For a seed with arrivals \(A\), completions \(C\) and final backlog \(B\), the count lies in \([\max(0,A-C),\min(A,B)]\).
-\par\src{Source records in \rec{evidence/matched-lossless/holdout/} (frozen protocol, seeds and paired differences). SRS uses simultaneous swap selection \cite{srs}. Pressure visits pivots sequentially.}
-
-\lead{What Q-CAST and the hybrid are given.} The opportunity-clock comparison wraps Shi and Qian's native primary and recovery path planner \cite{qcast} at the authors' post-publication revision \texttt{0a0251d}. At each integer boundary, finish the preceding slot, serve previously visible demand, then expose new requests. New arrivals become visible at the next boundary. All arms start empty. Each delivered Bell pair retires one oldest matching request. A global-FIFO control also tested blocking across classes.
-
-\begin{center}\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.75\linewidth}@{}}\toprule
-Resource & Common interface and policy differences\\\midrule
-Physical trials & Two lanes per edge per slot. Commit endpoint qubits and lanes before seeing outcomes. Failures cost a full slot and swaps succeed. No separate optical port or fidelity filter in this abstract clock.\\
-Native Q-CAST & Uses pending demand to allocate from free node totals. Replays recovery on selected outcomes and resets unused pairs at slot end.\\
-Persistent pressure & Keeps generated stock against the next slot's hard budget, with fixed quotas per physical origin. Can serve from cache at the start. Finite-cutoff outputs inherit the earliest input deadline.\\
-Released hybrid & Exact cache hits first. On misses Q-CAST plans on residual \emph{physical} qubits and lanes. Unguarded pressure stocks unused resources under origin quotas. A quota can disable a lane that a planner could use.\\\bottomrule
-\end{tabular}\end{center}
+\subsection{Archived native Q-CAST and service-order controls}
 On a diamond with rates \(0.50,0.25,0.15\) for \(03,01,12\), respectively, concurrent per-pair service across ten matched seeds in \((100,400]\) gave reset Q-CAST 0.9050 and persistent unguarded pressure 0.5913 completions/slot at four slots and \(p=0.5\), a paired difference of 0.3137 [0.2799, 0.3474]. With perfect links it was 0.0037 [\(-0.0107,0.0180\)]. At two slots and \(p=0.5\), native order gave pair \(12\) zero service in all ten seeds. Reversing tie priority restored service in all ten. Across seven systems and the four physical conditions, 193/280 global-FIFO runs had zero measured service versus 10/280 with per-pair service.
 \par\src{Source records in \rec{evidence/prior/qcast/concurrent-main-01/} and \rec{order-sensitivity-01/} under the same parent. Units and intervals use completions per slot and paired seeds.}
 
@@ -178,10 +164,10 @@ For two independent Werner links of fidelity \(F\), an ideal unpurified swap mul
 
 \lead{Theorem 3 borrows the guard.} Talsma, Iñesta and Wehner choose a second link with a different local qubit orientation in Algorithm~1, step~3.2. They study continuous distribution on regular topologies with cutoff and sufficient storage \cite{talsma}. The earlier Iñesta--Wehner SRS filter tests the \emph{remote partners'} physical adjacency \cite[Alg.~1, step~3.2]{srs}. Beyond this chain the two predicates can disagree. Strict-load stability conditions appear in quantum matching with resource abandonment \cite[Thm.~1]{matching} and adaptive repeater control \cite[Sec.~II.E]{piparo}. Exceptional first services are classical \cite{welch}. Here we identify the actual idle caches, prove the critical classification and rates, and prove that orientation preserves the saturated trajectory of this particular pressure policy.
 
-\lead{What remains open.} Pooling slots, allowing expiry or swap failure, increasing \(D\), and adding demand classes or paths change the dynamics used in these proofs. A fair five-policy comparison still needs corrected balancing, guarded pressure, reset Q-CAST, a guard-matched hybrid and an executable quantum-storage overlay, with the same workload, physical costs and message accounting. The released hybrid uses unguarded pressure. The cycle comparison also lacks its matched balancing arm. Further questions are predictive blocking away from calibration, a hard-slot interpretation of the LP, larger graphs and a public-input physical benchmark. These remain future work.
+\lead{What remains open.} Pooling slots, allowing expiry or swap failure, increasing \(D\), and adding demand classes or paths change the dynamics used in these proofs. The small-network results in Section~\ref{sec:eval} compare specific allocations, cache rules, information and a synchronous opportunity clock. Predicting blocking away from calibration and relating mean-memory LP targets to hard slots remain separate sizing questions. Larger graphs, fidelity-qualified hardware rankings and signaling delays require their own studies.
 
 \smallskip\hrule\smallskip
-\src{\textbf{Source and build.} This report uses the POQI checkout \texttt{ebe7668}. Protocol definitions are in \rec{src/poqi/simulation/sequence_adapter.py} and the neighboring \rec{inventory.py}. The model and its history are in \rec{docs/finite-memory-model.md}. Repository-relative records appear beside each result. The LaTeX source contains the figures and bibliography. Build from the repository root with}\par\smallskip\begingroup\small\verb|tectonic --outdir report report/guarded-pressure.tex|\endgroup
+\src{\textbf{Source and build.} The reviewed Phase A report at \texttt{090c931} is the base of this revision. The Phase B evidence records the inputs and hashes of the new runners. Protocol definitions are in \rec{src/poqi/simulation/sequence_adapter.py} and the neighboring \rec{inventory.py}. The model and its history are in \rec{docs/finite-memory-model.md}. Repository-relative records appear beside each result. The LaTeX source contains the figures and bibliography. Build from the repository root with}\par\smallskip\begingroup\small\verb|tectonic --outdir report report/guarded-pressure.tex|\endgroup
 
 \clearpage
 \appendix
